@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T19:31:47.532250+00:00",
+ "generatedAt": "2027-01-02T19:43:12.012835+00:00",
  "posts": 725,
  "withCamera": 637,
  "review": 88,
@@ -29,7 +29,10 @@
    "reason": "low score 74.1; low margin 1.2",
    "bestCamera": "3001020_2",
    "bestScore": 74.1,
-   "bestLocation": "RV83 SELJESTAD (5moh - RETNING SENTRUM)"
+   "bestLocation": "RV83 SELJESTAD (5moh - RETNING SENTRUM)",
+   "clipTop": "3001011_1",
+   "clipScore": 0.8188,
+   "clipMargin": 0.0068
   },
   {
    "rkey": "3lxcqrtbu5m2h",
@@ -39,7 +42,10 @@
    "reason": "low score 41.4; low margin 2.4",
    "bestCamera": "0529002_1",
    "bestScore": 41.4,
-   "bestLocation": "RV4 STRYKEN : EE"
+   "bestLocation": "RV4 STRYKEN : EE",
+   "clipTop": "1829023_1",
+   "clipScore": 0.8368,
+   "clipMargin": 0.0287
   },
   {
    "rkey": "3lzo5j7ka5t2g",
@@ -49,7 +55,10 @@
    "reason": "low score 88.4",
    "bestCamera": "3000615_1",
    "bestScore": 88.4,
-   "bestLocation": "E10 MOSKENES FERJEKAI (3moh - RETNING MOSKENES)"
+   "bestLocation": "E10 MOSKENES FERJEKAI (3moh - RETNING MOSKENES)",
+   "clipTop": "3001003_1",
+   "clipScore": 0.7955,
+   "clipMargin": 0.0024
   },
   {
    "rkey": "3m2al5rec662c",
@@ -59,7 +68,10 @@
    "reason": "low score 76.3",
    "bestCamera": "3000805_1",
    "bestScore": 76.3,
-   "bestLocation": "E6 STORJORD DEGNHVILEPLASS (126moh - RETNING STORJORD DEGNHVILEPLASS)"
+   "bestLocation": "E6 STORJORD DEGNHVILEPLASS (126moh - RETNING STORJORD DEGNHVILEPLASS)",
+   "clipTop": "3000626_1",
+   "clipScore": 0.8507,
+   "clipMargin": 0.0223
   },
   {
    "rkey": "3m2n5gd5gah2d",
@@ -69,7 +81,10 @@
    "reason": "low score 56.1",
    "bestCamera": "1900178_1",
    "bestScore": 56.1,
-   "bestLocation": "E8 SANDVIKEIDET (74moh - RETNING RAMFJORDBOTN)"
+   "bestLocation": "E8 SANDVIKEIDET (74moh - RETNING RAMFJORDBOTN)",
+   "clipTop": "1129027_2",
+   "clipScore": 0.8503,
+   "clipMargin": 0.0068
   },
   {
    "rkey": "3m2tui6s5zy2h",
@@ -79,7 +94,10 @@
    "reason": "low score 64.9",
    "bestCamera": "0529013_1",
    "bestScore": 64.9,
-   "bestLocation": "R6 ROSTEN (384moh - RETNING DOVRE)"
+   "bestLocation": "R6 ROSTEN (384moh - RETNING DOVRE)",
+   "clipTop": "1429009_1",
+   "clipScore": 0.8019,
+   "clipMargin": 0.0101
   },
   {
    "rkey": "3m36qqtaxky2u",
@@ -89,7 +107,10 @@
    "reason": "low score 75.8",
    "bestCamera": "3000881_1",
    "bestScore": 75.8,
-   "bestLocation": "E39 VIKESA DAGNHVILEPLASS (79moh - RETNING BJERKREIM)"
+   "bestLocation": "E39 VIKESA DAGNHVILEPLASS (79moh - RETNING BJERKREIM)",
+   "clipTop": "3000626_1",
+   "clipScore": 0.7204,
+   "clipMargin": 0.0039
   },
   {
    "rkey": "3m3yqrwciqh2n",
@@ -99,7 +120,10 @@
    "reason": "low score 86.9",
    "bestCamera": "3000626_1",
    "bestScore": 86.9,
-   "bestLocation": "E6 FAUSKE DAGNHVILEPLASS (36moh - RETNING FAUSKE)"
+   "bestLocation": "E6 FAUSKE DAGNHVILEPLASS (36moh - RETNING FAUSKE)",
+   "clipTop": "3000626_1",
+   "clipScore": 0.8496,
+   "clipMargin": 0.0396
   },
   {
    "rkey": "3me6pie6dgq2n",
@@ -109,7 +133,10 @@
    "reason": "low score 46.2",
    "bestCamera": "3000004_1",
    "bestScore": 46.2,
-   "bestLocation": "FV6650 GRANASEN (170moh - RETNING ROSTEN/E6)"
+   "bestLocation": "FV6650 GRANASEN (170moh - RETNING ROSTEN/E6)",
+   "clipTop": "1529016_1",
+   "clipScore": 0.8104,
+   "clipMargin": 0.0028
   },
   {
    "rkey": "3mfjhp4ebab2j",
@@ -119,7 +146,10 @@
    "reason": "low score 72.1; low margin 3.0",
    "bestCamera": "3000045_1",
    "bestScore": 72.1,
-   "bestLocation": "E39 KRONBORG (6moh - RETNING FORDE SENTRUM )"
+   "bestLocation": "E39 KRONBORG (6moh - RETNING FORDE SENTRUM )",
+   "clipTop": "3000594_2",
+   "clipScore": 0.8057,
+   "clipMargin": 0.0016
   },
   {
    "rkey": "3mfqzde6ssk2o",
@@ -129,7 +159,10 @@
    "reason": "low score 72.2; low margin 4.9",
    "bestCamera": "1229038_1",
    "bestScore": 72.2,
-   "bestLocation": "RV555 SOTRABRUA VEST 1 (45moh - RETNING SOTRA)"
+   "bestLocation": "RV555 SOTRABRUA VEST 1 (45moh - RETNING SOTRA)",
+   "clipTop": "3001110_1",
+   "clipScore": 0.8279,
+   "clipMargin": 0.0045
   },
   {
    "rkey": "3mfyjgajsie23",
@@ -139,7 +172,10 @@
    "reason": "low score 53.2",
    "bestCamera": "3000004_1",
    "bestScore": 53.2,
-   "bestLocation": "FV6650 GRANASEN (170moh - RETNING ROSTEN/E6)"
+   "bestLocation": "FV6650 GRANASEN (170moh - RETNING ROSTEN/E6)",
+   "clipTop": "1429011_2",
+   "clipScore": 0.8099,
+   "clipMargin": 0.0016
   },
   {
    "rkey": "3mg5ktlfvr322",
@@ -149,7 +185,10 @@
    "reason": "low score 60.9; low margin 0.4",
    "bestCamera": "3000755_1",
    "bestScore": 60.9,
-   "bestLocation": "FV220 HOLENE BRU (114moh)"
+   "bestLocation": "FV220 HOLENE BRU (114moh)",
+   "clipTop": "1529018_2",
+   "clipScore": 0.8792,
+   "clipMargin": 0.0028
   },
   {
    "rkey": "3mgfk2eprit2h",
@@ -159,7 +198,10 @@
    "reason": "low score 74.1; low margin 1.2",
    "bestCamera": "3001020_2",
    "bestScore": 74.1,
-   "bestLocation": "RV83 SELJESTAD (5moh - RETNING SENTRUM)"
+   "bestLocation": "RV83 SELJESTAD (5moh - RETNING SENTRUM)",
+   "clipTop": "3000028_1",
+   "clipScore": 0.7685,
+   "clipMargin": 0.0365
   },
   {
    "rkey": "3mgh7uhyjgj23",
@@ -169,7 +211,10 @@
    "reason": "low score 71.2; low margin 0.9",
    "bestCamera": "0529001_1",
    "bestScore": 71.2,
-   "bestLocation": "RV 4 EINA (409moh - RETNING GJOVIK)"
+   "bestLocation": "RV 4 EINA (409moh - RETNING GJOVIK)",
+   "clipTop": "0629020_1",
+   "clipScore": 0.8866,
+   "clipMargin": 0.0021
   },
   {
    "rkey": "3mghm4xf7ab2j",
@@ -179,7 +224,10 @@
    "reason": "low score 57.1",
    "bestCamera": "3000004_1",
    "bestScore": 57.1,
-   "bestLocation": "FV6650 GRANASEN (170moh - RETNING ROSTEN/E6)"
+   "bestLocation": "FV6650 GRANASEN (170moh - RETNING ROSTEN/E6)",
+   "clipTop": "3000005_1",
+   "clipScore": 0.7887,
+   "clipMargin": 0.0
   },
   {
    "rkey": "3mghmauldcj2c",
@@ -189,7 +237,10 @@
    "reason": "low score 71.2; low margin 0.9",
    "bestCamera": "0529001_1",
    "bestScore": 71.2,
-   "bestLocation": "RV 4 EINA (409moh - RETNING GJOVIK)"
+   "bestLocation": "RV 4 EINA (409moh - RETNING GJOVIK)",
+   "clipTop": "0629020_1",
+   "clipScore": 0.9026,
+   "clipMargin": 0.0336
   },
   {
    "rkey": "3mgi24mbwe323",
@@ -199,7 +250,10 @@
    "reason": "low score 71.2; low margin 0.9",
    "bestCamera": "0529001_1",
    "bestScore": 71.2,
-   "bestLocation": "RV 4 EINA (409moh - RETNING GJOVIK)"
+   "bestLocation": "RV 4 EINA (409moh - RETNING GJOVIK)",
+   "clipTop": "0629020_1",
+   "clipScore": 0.862,
+   "clipMargin": 0.0166
   },
   {
    "rkey": "3mgjqmw64cl2w",
@@ -209,7 +263,10 @@
    "reason": "low score 71.2; low margin 0.9",
    "bestCamera": "0529001_1",
    "bestScore": 71.2,
-   "bestLocation": "RV 4 EINA (409moh - RETNING GJOVIK)"
+   "bestLocation": "RV 4 EINA (409moh - RETNING GJOVIK)",
+   "clipTop": "0629020_1",
+   "clipScore": 0.8883,
+   "clipMargin": 0.0328
   },
   {
    "rkey": "3mgkkq3wo6w2o",
@@ -219,7 +276,10 @@
    "reason": "low score 71.2; low margin 0.9",
    "bestCamera": "0529001_1",
    "bestScore": 71.2,
-   "bestLocation": "RV 4 EINA (409moh - RETNING GJOVIK)"
+   "bestLocation": "RV 4 EINA (409moh - RETNING GJOVIK)",
+   "clipTop": "3000662_2",
+   "clipScore": 0.8657,
+   "clipMargin": 0.0017
   },
   {
    "rkey": "3mgwpelgesk2h",
@@ -229,7 +289,10 @@
    "reason": "low score 71.3; low margin 0.7",
    "bestCamera": "3000964_1",
    "bestScore": 71.3,
-   "bestLocation": "FV834 KIRKEVEIEN (24moh - RETNING STORMYRA)"
+   "bestLocation": "FV834 KIRKEVEIEN (24moh - RETNING STORMYRA)",
+   "clipTop": "1229010_1",
+   "clipScore": 0.8437,
+   "clipMargin": 0.0152
   },
   {
    "rkey": "3mh5vtvvb3w2s",
@@ -239,7 +302,10 @@
    "reason": "low score 38.1; low margin 0.6",
    "bestCamera": "2000051_1",
    "bestScore": 38.1,
-   "bestLocation": "FV98 IFJORDFJELLET. -~ , IE. AE A F /"
+   "bestLocation": "FV98 IFJORDFJELLET. -~ , IE. AE A F /",
+   "clipTop": "1429004_2",
+   "clipScore": 0.7417,
+   "clipMargin": 0.0011
   },
   {
    "rkey": "3mhiqxplg3x2w",
@@ -249,7 +315,10 @@
    "reason": "low score 78.8; low margin 2.7",
    "bestCamera": "3000574_1",
    "bestScore": 78.8,
-   "bestLocation": "RV15 GROTLI (915moh - RETNING LOM)"
+   "bestLocation": "RV15 GROTLI (915moh - RETNING LOM)",
+   "clipTop": "1529010_1",
+   "clipScore": 0.8574,
+   "clipMargin": 0.0158
   },
   {
    "rkey": "3mhpuxi5eld2b",
@@ -259,7 +328,10 @@
    "reason": "low score 74.1; low margin 1.2",
    "bestCamera": "3001020_2",
    "bestScore": 74.1,
-   "bestLocation": "RV83 SELJESTAD (5moh - RETNING SENTRUM)"
+   "bestLocation": "RV83 SELJESTAD (5moh - RETNING SENTRUM)",
+   "clipTop": "3000611_1",
+   "clipScore": 0.8327,
+   "clipMargin": 0.0048
   },
   {
    "rkey": "3mhryqtwmeh26",
@@ -269,7 +341,10 @@
    "reason": "low score 74.3",
    "bestCamera": "1429014_1",
    "bestScore": 74.3,
-   "bestLocation": "FV614 GRYTADALEN (418moh - RETNING FLORA)"
+   "bestLocation": "FV614 GRYTADALEN (418moh - RETNING FLORA)",
+   "clipTop": "0429001_1",
+   "clipScore": 0.8255,
+   "clipMargin": 0.0027
   },
   {
    "rkey": "3midyoge7ry22",
@@ -279,7 +354,10 @@
    "reason": "low score 75.5; low margin 1.2",
    "bestCamera": "1229029_2",
    "bestScore": 75.5,
-   "bestLocation": "E39 FJOSANGERVEIEN 2 (15moh - RETNING SENTRUM)"
+   "bestLocation": "E39 FJOSANGERVEIEN 2 (15moh - RETNING SENTRUM)",
+   "clipTop": "3000061_2",
+   "clipScore": 0.8237,
+   "clipMargin": 0.0539
   },
   {
    "rkey": "3mixqpx5kks2s",
@@ -289,7 +367,10 @@
    "reason": "low score 78.8; low margin 2.7",
    "bestCamera": "3000574_1",
    "bestScore": 78.8,
-   "bestLocation": "RV15 GROTLI (915moh - RETNING LOM)"
+   "bestLocation": "RV15 GROTLI (915moh - RETNING LOM)",
+   "clipTop": "1529010_1",
+   "clipScore": 0.8221,
+   "clipMargin": 0.005
   },
   {
    "rkey": "3miy4s6y6iv2e",
@@ -299,7 +380,10 @@
    "reason": "low score 74.1; low margin 1.2",
    "bestCamera": "3001020_2",
    "bestScore": 74.1,
-   "bestLocation": "RV83 SELJESTAD (5moh - RETNING SENTRUM)"
+   "bestLocation": "RV83 SELJESTAD (5moh - RETNING SENTRUM)",
+   "clipTop": "3001079_1",
+   "clipScore": 0.8168,
+   "clipMargin": 0.0223
   },
   {
    "rkey": "3miy5duvcxg22",
@@ -309,7 +393,10 @@
    "reason": "low score 74.8; low margin 0.6",
    "bestCamera": "3001135_1",
    "bestScore": 74.8,
-   "bestLocation": "E134 SELJESTADTUNNELEN VEST (793moh - RETNING HAUGESUND)"
+   "bestLocation": "E134 SELJESTADTUNNELEN VEST (793moh - RETNING HAUGESUND)",
+   "clipTop": "0629020_1",
+   "clipScore": 0.8308,
+   "clipMargin": 0.0071
   },
   {
    "rkey": "3mj55njhfio2c",
@@ -319,7 +406,10 @@
    "reason": "low score 56.0",
    "bestCamera": "3000004_1",
    "bestScore": 56.0,
-   "bestLocation": "FV6650 GRANASEN (170moh - RETNING ROSTEN/E6)"
+   "bestLocation": "FV6650 GRANASEN (170moh - RETNING ROSTEN/E6)",
+   "clipTop": "3001003_1",
+   "clipScore": 0.7194,
+   "clipMargin": 0.0079
   },
   {
    "rkey": "3mjjq6kc7vy2r",
@@ -329,7 +419,10 @@
    "reason": "low score 26.1",
    "bestCamera": "0129004_1",
    "bestScore": 26.1,
-   "bestLocation": "FV 124 STROMSFOSS"
+   "bestLocation": "FV 124 STROMSFOSS",
+   "clipTop": "3000010_1",
+   "clipScore": 0.7465,
+   "clipMargin": 0.0104
   },
   {
    "rkey": "3mjragrbcut2y",
@@ -339,7 +432,10 @@
    "reason": "low score 30.8; low margin 1.2",
    "bestCamera": "3000559_1",
    "bestScore": 30.8,
-   "bestLocation": "RV7 SABALLIE (930moh)"
+   "bestLocation": "RV7 SABALLIE (930moh)",
+   "clipTop": "3000005_1",
+   "clipScore": 0.8184,
+   "clipMargin": 0.0023
   },
   {
    "rkey": "3mk2xtznqjd2p",
@@ -349,7 +445,10 @@
    "reason": "ocr unreadable; low score 44.9",
    "bestCamera": "1229010_1",
    "bestScore": 44.9,
-   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A"
+   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A",
+   "clipTop": "1129010_1",
+   "clipScore": 0.8246,
+   "clipMargin": 0.0012
   },
   {
    "rkey": "3mkaepry5qp2q",
@@ -359,7 +458,10 @@
    "reason": "low score 43.6; low margin 2.9",
    "bestCamera": "3001150_1",
    "bestScore": 43.6,
-   "bestLocation": "E69 VESTERPOLLEN, RETNING OST"
+   "bestLocation": "E69 VESTERPOLLEN, RETNING OST",
+   "clipTop": "3000631_1",
+   "clipScore": 0.8004,
+   "clipMargin": 0.0031
   },
   {
    "rkey": "3mkasunm5ln2y",
@@ -369,7 +471,10 @@
    "reason": "low score 38.1",
    "bestCamera": "3001049_1",
    "bestScore": 38.1,
-   "bestLocation": "FV64 ARADALEN 1"
+   "bestLocation": "FV64 ARADALEN 1",
+   "clipTop": "3001079_1",
+   "clipScore": 0.7857,
+   "clipMargin": 0.0145
   },
   {
    "rkey": "3mkk5n7z5t72w",
@@ -379,7 +484,10 @@
    "reason": "low score 34.8; low margin 2.5",
    "bestCamera": "0529002_1",
    "bestScore": 34.8,
-   "bestLocation": "RV4 STRYKEN : EE"
+   "bestLocation": "RV4 STRYKEN : EE",
+   "clipTop": "1129016_1",
+   "clipScore": 0.6866,
+   "clipMargin": 0.011
   },
   {
    "rkey": "3mkzlvfrb7c22",
@@ -389,7 +497,10 @@
    "reason": "low score 78.8; low margin 2.7",
    "bestCamera": "3000574_1",
    "bestScore": 78.8,
-   "bestLocation": "RV15 GROTLI (915moh - RETNING LOM)"
+   "bestLocation": "RV15 GROTLI (915moh - RETNING LOM)",
+   "clipTop": "1529010_1",
+   "clipScore": 0.8823,
+   "clipMargin": 0.0423
   },
   {
    "rkey": "3mlb5cj5lnz2r",
@@ -399,7 +510,10 @@
    "reason": "low score 78.8; low margin 2.7",
    "bestCamera": "3000574_1",
    "bestScore": 78.8,
-   "bestLocation": "RV15 GROTLI (915moh - RETNING LOM)"
+   "bestLocation": "RV15 GROTLI (915moh - RETNING LOM)",
+   "clipTop": "3001079_1",
+   "clipScore": 0.8193,
+   "clipMargin": 0.0089
   },
   {
    "rkey": "3mlb5eoxwzg2j",
@@ -409,7 +523,10 @@
    "reason": "no candidates",
    "bestCamera": null,
    "bestScore": null,
-   "bestLocation": null
+   "bestLocation": null,
+   "clipTop": "1129007_1",
+   "clipScore": 0.8221,
+   "clipMargin": 0.009
   },
   {
    "rkey": "3mldzvfwkq62b",
@@ -419,7 +536,10 @@
    "reason": "low score 48.0; low margin 0.9",
    "bestCamera": "1229010_1",
    "bestScore": 48.0,
-   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A"
+   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A",
+   "clipTop": "1429009_1",
+   "clipScore": 0.8447,
+   "clipMargin": 0.0178
   },
   {
    "rkey": "3mllpayyaob2w",
@@ -429,7 +549,10 @@
    "reason": "low score 38.9; low margin 0.2",
    "bestCamera": "3000941_1",
    "bestScore": 38.9,
-   "bestLocation": "5 - OE , A +L) ND ‘NT"
+   "bestLocation": "5 - OE , A +L) ND ‘NT",
+   "clipTop": "1429040_1",
+   "clipScore": 0.7991,
+   "clipMargin": 0.0133
   },
   {
    "rkey": "3mlvphoffom2j",
@@ -439,7 +562,10 @@
    "reason": "low score 27.8; low margin 0.5",
    "bestCamera": "3001149_1",
    "bestScore": 27.8,
-   "bestLocation": "RV94 KLINKASTUPET, RETNING SER"
+   "bestLocation": "RV94 KLINKASTUPET, RETNING SER",
+   "clipTop": "3000061_1",
+   "clipScore": 0.7906,
+   "clipMargin": 0.0176
   },
   {
    "rkey": "3mm4wusy7am2w",
@@ -449,7 +575,10 @@
    "reason": "low score 40.8; low margin 0.1",
    "bestCamera": "1429047_1",
    "bestScore": 40.8,
-   "bestLocation": "E39 REED (82moh - RETNING SKEI )"
+   "bestLocation": "E39 REED (82moh - RETNING SKEI )",
+   "clipTop": "0729014_1",
+   "clipScore": 0.8157,
+   "clipMargin": 0.0007
   },
   {
    "rkey": "3mmbkfcp4kj2j",
@@ -459,7 +588,10 @@
    "reason": "ocr unreadable; no candidates",
    "bestCamera": null,
    "bestScore": null,
-   "bestLocation": null
+   "bestLocation": null,
+   "clipTop": "1429031_1",
+   "clipScore": 0.8537,
+   "clipMargin": 0.0105
   },
   {
    "rkey": "3mmbvcoq4za2w",
@@ -469,7 +601,10 @@
    "reason": "low score 46.2",
    "bestCamera": "1229010_1",
    "bestScore": 46.2,
-   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A"
+   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A",
+   "clipTop": "1429031_1",
+   "clipScore": 0.8248,
+   "clipMargin": 0.0012
   },
   {
    "rkey": "3mme4yehom32j",
@@ -479,7 +614,10 @@
    "reason": "low score 73.2; low margin 1.6",
    "bestCamera": "1229031_1",
    "bestScore": 73.2,
-   "bestLocation": "FV560 KROSSLEITET (79moh - RETNING STRAUME)"
+   "bestLocation": "FV560 KROSSLEITET (79moh - RETNING STRAUME)",
+   "clipTop": "1529010_1",
+   "clipScore": 0.8291,
+   "clipMargin": 0.0136
   },
   {
    "rkey": "3mmtzdskt2c2r",
@@ -489,7 +627,10 @@
    "reason": "low score 41.7; low margin 2.3",
    "bestCamera": "3001036_1",
    "bestScore": 41.7,
-   "bestLocation": "E69 SKIPSFJORDEN, RETNING SKIPSFJORDEN VEST _ A A SN NE ESA SREEPPY SNARL"
+   "bestLocation": "E69 SKIPSFJORDEN, RETNING SKIPSFJORDEN VEST _ A A SN NE ESA SREEPPY SNARL",
+   "clipTop": "3000868_1",
+   "clipScore": 0.698,
+   "clipMargin": 0.0146
   },
   {
    "rkey": "3mmvqx2mmaf2y",
@@ -499,7 +640,10 @@
    "reason": "low score 40.7; low margin 0.2",
    "bestCamera": "3000999_1",
    "bestScore": 40.7,
-   "bestLocation": "RV827 SETRAN (SMOH - RETNING E6)"
+   "bestLocation": "RV827 SETRAN (SMOH - RETNING E6)",
+   "clipTop": "3000782_1",
+   "clipScore": 0.8053,
+   "clipMargin": 0.0501
   },
   {
    "rkey": "3mmvr3nc5za2z",
@@ -509,7 +653,10 @@
    "reason": "low score 61.7",
    "bestCamera": "3000864_1",
    "bestScore": 61.7,
-   "bestLocation": "RV15 OSPELI BRU, RETNING STRYN (471moh - RETNING STRYN)"
+   "bestLocation": "RV15 OSPELI BRU, RETNING STRYN (471moh - RETNING STRYN)",
+   "clipTop": "1429028_1",
+   "clipScore": 0.7038,
+   "clipMargin": 0.007
   },
   {
    "rkey": "3mmw3elo7762b",
@@ -519,7 +666,10 @@
    "reason": "low score 43.1; low margin 1.2",
    "bestCamera": "3000603_2",
    "bestScore": 43.1,
-   "bestLocation": "E16 FILEFJELLSTUNNELEN VEST 2 (XX MOH - RETNING FAGERNES )"
+   "bestLocation": "E16 FILEFJELLSTUNNELEN VEST 2 (XX MOH - RETNING FAGERNES )",
+   "clipTop": "3001101_1",
+   "clipScore": 0.7923,
+   "clipMargin": 0.0059
   },
   {
    "rkey": "3mmyb2jjia22c",
@@ -529,7 +679,10 @@
    "reason": "low score 46.2; low margin 3.8",
    "bestCamera": "1229010_1",
    "bestScore": 46.2,
-   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A"
+   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A",
+   "clipTop": "0129003_1",
+   "clipScore": 0.7531,
+   "clipMargin": 0.0035
   },
   {
    "rkey": "3mmz36guegm2b",
@@ -539,7 +692,10 @@
    "reason": "low score 78.4; low margin 2.1",
    "bestCamera": "1729007_1",
    "bestScore": 78.4,
-   "bestLocation": "E14 MEADAL (67moh - RETNING STJARDAL)"
+   "bestLocation": "E14 MEADAL (67moh - RETNING STJARDAL)",
+   "clipTop": "3001079_1",
+   "clipScore": 0.8298,
+   "clipMargin": 0.0002
   },
   {
    "rkey": "3mnbzgyl43i2c",
@@ -549,7 +705,10 @@
    "reason": "ocr unreadable; low score 33.7; low margin 0.7",
    "bestCamera": "3001149_1",
    "bestScore": 33.7,
-   "bestLocation": "RV94 KLINKASTUPET, RETNING SER"
+   "bestLocation": "RV94 KLINKASTUPET, RETNING SER",
+   "clipTop": "3001079_1",
+   "clipScore": 0.8132,
+   "clipMargin": 0.0275
   },
   {
    "rkey": "3mnewrjbazh26",
@@ -559,7 +718,10 @@
    "reason": "low score 45.5",
    "bestCamera": "0529002_1",
    "bestScore": 45.5,
-   "bestLocation": "RV4 STRYKEN : EE"
+   "bestLocation": "RV4 STRYKEN : EE",
+   "clipTop": "3000868_1",
+   "clipScore": 0.7139,
+   "clipMargin": 0.0013
   },
   {
    "rkey": "3mnex6vi7yi26",
@@ -569,7 +731,10 @@
    "reason": "low score 43.2; low margin 2.0",
    "bestCamera": "3001096_2",
    "bestScore": 43.2,
-   "bestLocation": "E6 JESSHEIM DAGNHVILEPLASS"
+   "bestLocation": "E6 JESSHEIM DAGNHVILEPLASS",
+   "clipTop": "3001079_1",
+   "clipScore": 0.7722,
+   "clipMargin": 0.006
   },
   {
    "rkey": "3mnfq367nri26",
@@ -579,7 +744,10 @@
    "reason": "low score 36.4",
    "bestCamera": "0529002_1",
    "bestScore": 36.4,
-   "bestLocation": "RV4 STRYKEN : EE"
+   "bestLocation": "RV4 STRYKEN : EE",
+   "clipTop": "3000061_1",
+   "clipScore": 0.6736,
+   "clipMargin": 0.0068
   },
   {
    "rkey": "3mnrts7jqhu27",
@@ -589,7 +757,10 @@
    "reason": "low score 45.3; low margin 3.2",
    "bestCamera": "1229010_1",
    "bestScore": 45.3,
-   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A"
+   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A",
+   "clipTop": "3000462_1",
+   "clipScore": 0.7705,
+   "clipMargin": 0.0016
   },
   {
    "rkey": "3mntvbgmsvg2b",
@@ -599,7 +770,10 @@
    "reason": "low score 48.6",
    "bestCamera": "0529002_1",
    "bestScore": 48.6,
-   "bestLocation": "RV4 STRYKEN : EE"
+   "bestLocation": "RV4 STRYKEN : EE",
+   "clipTop": "1429040_1",
+   "clipScore": 0.8104,
+   "clipMargin": 0.0404
   },
   {
    "rkey": "3mo3id327ql2a",
@@ -609,7 +783,10 @@
    "reason": "low score 43.1; low margin 3.1",
    "bestCamera": "1229010_1",
    "bestScore": 43.1,
-   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A"
+   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A",
+   "clipTop": "3000060_1",
+   "clipScore": 0.8025,
+   "clipMargin": 0.0193
   },
   {
    "rkey": "3mo3rxh7qkd2a",
@@ -619,7 +796,10 @@
    "reason": "low score 32.4; low margin 2.4",
    "bestCamera": "3001149_1",
    "bestScore": 32.4,
-   "bestLocation": "RV94 KLINKASTUPET, RETNING SER"
+   "bestLocation": "RV94 KLINKASTUPET, RETNING SER",
+   "clipTop": "3001083_1",
+   "clipScore": 0.8231,
+   "clipMargin": 0.0014
   },
   {
    "rkey": "3modmjd46ik2y",
@@ -629,7 +809,10 @@
    "reason": "low score 41.2; low margin 0.3",
    "bestCamera": "3000618_1",
    "bestScore": 41.2,
-   "bestLocation": "E6 SKARBERGET FERJEKAI (2moh - RETNING SKARBERGET)"
+   "bestLocation": "E6 SKARBERGET FERJEKAI (2moh - RETNING SKARBERGET)",
+   "clipTop": "3000868_1",
+   "clipScore": 0.7308,
+   "clipMargin": 0.0059
   },
   {
    "rkey": "3mog2umyco42l",
@@ -639,7 +822,10 @@
    "reason": "low score 31.6; low margin 3.7",
    "bestCamera": "3001103_1",
    "bestScore": 31.6,
-   "bestLocation": "FV21 JAVALL (160moh)"
+   "bestLocation": "FV21 JAVALL (160moh)",
+   "clipTop": "3001023_1",
+   "clipScore": 0.7922,
+   "clipMargin": 0.0008
   },
   {
    "rkey": "3mokubdqvvx2g",
@@ -649,7 +835,10 @@
    "reason": "low score 77.4; low margin 1.2",
    "bestCamera": "1229029_2",
    "bestScore": 77.4,
-   "bestLocation": "E39 FJOSANGERVEIEN 2 (15moh - RETNING SENTRUM)"
+   "bestLocation": "E39 FJOSANGERVEIEN 2 (15moh - RETNING SENTRUM)",
+   "clipTop": "3000028_2",
+   "clipScore": 0.7646,
+   "clipMargin": 0.0001
   },
   {
    "rkey": "3monh63rccd23",
@@ -659,7 +848,10 @@
    "reason": "low score 74.1; low margin 1.2",
    "bestCamera": "3001020_2",
    "bestScore": 74.1,
-   "bestLocation": "RV83 SELJESTAD (5moh - RETNING SENTRUM)"
+   "bestLocation": "RV83 SELJESTAD (5moh - RETNING SENTRUM)",
+   "clipTop": "3001079_1",
+   "clipScore": 0.7602,
+   "clipMargin": 0.0349
   },
   {
    "rkey": "3mout6liedx2m",
@@ -669,7 +861,10 @@
    "reason": "low score 20.0; low margin 1.0",
    "bestCamera": "3001049_1",
    "bestScore": 20.0,
-   "bestLocation": "FV64 ARADALEN 1"
+   "bestLocation": "FV64 ARADALEN 1",
+   "clipTop": "3001079_1",
+   "clipScore": 0.7267,
+   "clipMargin": 0.0436
   },
   {
    "rkey": "3mp4tnlyxfs2k",
@@ -679,7 +874,10 @@
    "reason": "low score 87.5",
    "bestCamera": "3000162_1",
    "bestScore": 87.5,
-   "bestLocation": "RV5 LZRDALSOYRI (10moh - RETNING FODNES )"
+   "bestLocation": "RV5 LZRDALSOYRI (10moh - RETNING FODNES )",
+   "clipTop": "1429009_1",
+   "clipScore": 0.8301,
+   "clipMargin": 0.0302
   },
   {
    "rkey": "3mpbe64b3iw2z",
@@ -689,7 +887,10 @@
    "reason": "low score 51.9; low margin 0.7",
    "bestCamera": "3001049_1",
    "bestScore": 51.9,
-   "bestLocation": "FV64 ARADALEN 1"
+   "bestLocation": "FV64 ARADALEN 1",
+   "clipTop": "3001079_1",
+   "clipScore": 0.8049,
+   "clipMargin": 0.0171
   },
   {
    "rkey": "3mpbr3nfwe723",
@@ -699,7 +900,10 @@
    "reason": "low score 33.3; low margin 3.7",
    "bestCamera": "0529002_1",
    "bestScore": 33.3,
-   "bestLocation": "RV4 STRYKEN : EE"
+   "bestLocation": "RV4 STRYKEN : EE",
+   "clipTop": "3000010_1",
+   "clipScore": 0.766,
+   "clipMargin": 0.0237
   },
   {
    "rkey": "3mplwqap2322j",
@@ -709,7 +913,10 @@
    "reason": "low score 74.1; low margin 1.2",
    "bestCamera": "3001020_2",
    "bestScore": 74.1,
-   "bestLocation": "RV83 SELJESTAD (5moh - RETNING SENTRUM)"
+   "bestLocation": "RV83 SELJESTAD (5moh - RETNING SENTRUM)",
+   "clipTop": "3000028_1",
+   "clipScore": 0.737,
+   "clipMargin": 0.0131
   },
   {
    "rkey": "3mpnnopz4zz2h",
@@ -719,7 +926,10 @@
    "reason": "low score 78.8; low margin 2.7",
    "bestCamera": "3000574_1",
    "bestScore": 78.8,
-   "bestLocation": "RV15 GROTLI (915moh - RETNING LOM)"
+   "bestLocation": "RV15 GROTLI (915moh - RETNING LOM)",
+   "clipTop": "3001079_1",
+   "clipScore": 0.8178,
+   "clipMargin": 0.014
   },
   {
    "rkey": "3mq7n3xgckq2a",
@@ -729,7 +939,10 @@
    "reason": "low score 78.8; low margin 2.7",
    "bestCamera": "3000574_1",
    "bestScore": 78.8,
-   "bestLocation": "RV15 GROTLI (915moh - RETNING LOM)"
+   "bestLocation": "RV15 GROTLI (915moh - RETNING LOM)",
+   "clipTop": "1529010_1",
+   "clipScore": 0.8742,
+   "clipMargin": 0.0259
   },
   {
    "rkey": "3mq7nbxabn42c",
@@ -739,7 +952,10 @@
    "reason": "no candidates",
    "bestCamera": null,
    "bestScore": null,
-   "bestLocation": null
+   "bestLocation": null,
+   "clipTop": "1429009_1",
+   "clipScore": 0.7968,
+   "clipMargin": 0.0478
   },
   {
    "rkey": "3mqewhz3irg2c",
@@ -749,7 +965,10 @@
    "reason": "no candidates",
    "bestCamera": null,
    "bestScore": null,
-   "bestLocation": null
+   "bestLocation": null,
+   "clipTop": "1429009_1",
+   "clipScore": 0.7877,
+   "clipMargin": 0.0067
   },
   {
    "rkey": "3mqk4wlc6w42z",
@@ -759,7 +978,10 @@
    "reason": "low score 26.3; low margin 2.8",
    "bestCamera": "3001103_1",
    "bestScore": 26.3,
-   "bestLocation": "FV21 JAVALL (160moh)"
+   "bestLocation": "FV21 JAVALL (160moh)",
+   "clipTop": "3001003_1",
+   "clipScore": 0.802,
+   "clipMargin": 0.0153
   },
   {
    "rkey": "3mqlqhrmxqh26",
@@ -769,7 +991,10 @@
    "reason": "low score 39.1; low margin 2.1",
    "bestCamera": "1229010_1",
    "bestScore": 39.1,
-   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A"
+   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A",
+   "clipTop": "3000028_1",
+   "clipScore": 0.7916,
+   "clipMargin": 0.0026
   },
   {
    "rkey": "3mqp24geb3z24",
@@ -779,7 +1004,10 @@
    "reason": "ocr unreadable; low score 46.9; low margin 4.3",
    "bestCamera": "3000050_1",
    "bestScore": 46.9,
-   "bestLocation": "E8 RASTEPLASS SARASTEIN"
+   "bestLocation": "E8 RASTEPLASS SARASTEIN",
+   "clipTop": "1229019_1",
+   "clipScore": 0.7158,
+   "clipMargin": 0.0128
   },
   {
    "rkey": "3mqp25zfcvz24",
@@ -789,7 +1017,10 @@
    "reason": "low score 31.6; low margin 3.7",
    "bestCamera": "3001103_1",
    "bestScore": 31.6,
-   "bestLocation": "FV21 JAVALL (160moh)"
+   "bestLocation": "FV21 JAVALL (160moh)",
+   "clipTop": "3000868_1",
+   "clipScore": 0.7956,
+   "clipMargin": 0.0089
   },
   {
    "rkey": "3mr65vcdvlx2x",
@@ -799,7 +1030,10 @@
    "reason": "low score 44.4; low margin 2.1",
    "bestCamera": "1229010_1",
    "bestScore": 44.4,
-   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A"
+   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A",
+   "clipTop": "3001079_1",
+   "clipScore": 0.7578,
+   "clipMargin": 0.0442
   },
   {
    "rkey": "3mr7vc4armb2g",
@@ -809,7 +1043,10 @@
    "reason": "no candidates",
    "bestCamera": null,
    "bestScore": null,
-   "bestLocation": null
+   "bestLocation": null,
+   "clipTop": "1129038_2",
+   "clipScore": 0.8084,
+   "clipMargin": 0.0145
   },
   {
    "rkey": "3mrfbanthvn2p",
@@ -819,7 +1056,10 @@
    "reason": "low score 46.7",
    "bestCamera": "0529002_1",
    "bestScore": 46.7,
-   "bestLocation": "RV4 STRYKEN : EE"
+   "bestLocation": "RV4 STRYKEN : EE",
+   "clipTop": "3000028_1",
+   "clipScore": 0.7461,
+   "clipMargin": 0.0027
   },
   {
    "rkey": "3mrjx2qytlq22",
@@ -829,7 +1069,10 @@
    "reason": "low score 32.4; low margin 0.8",
    "bestCamera": "1229010_1",
    "bestScore": 32.4,
-   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A"
+   "bestLocation": "SA HE A 2 GOES EPS WIR] AR A",
+   "clipTop": "3000462_1",
+   "clipScore": 0.7915,
+   "clipMargin": 0.0089
   },
   {
    "rkey": "3mrps3r5baz2s",
@@ -839,7 +1082,10 @@
    "reason": "low score 37.0; low margin 1.5",
    "bestCamera": "3001150_1",
    "bestScore": 37.0,
-   "bestLocation": "E69 VESTERPOLLEN, RETNING OST"
+   "bestLocation": "E69 VESTERPOLLEN, RETNING OST",
+   "clipTop": "1429009_1",
+   "clipScore": 0.7627,
+   "clipMargin": 0.0332
   },
   {
    "rkey": "3mrruqzwike2y",
@@ -849,7 +1095,10 @@
    "reason": "low score 35.3; low margin 0.8",
    "bestCamera": "3000615_1",
    "bestScore": 35.3,
-   "bestLocation": "E10 MOSKENES FERJEKAI (3moh - RETNING MOSKENES)"
+   "bestLocation": "E10 MOSKENES FERJEKAI (3moh - RETNING MOSKENES)",
+   "clipTop": "1129016_1",
+   "clipScore": 0.8622,
+   "clipMargin": 0.0291
   },
   {
    "rkey": "3mvij4ewewl2z",
@@ -859,7 +1108,10 @@
    "reason": "low score 51.9; low margin 0.5",
    "bestCamera": "3001144_2",
    "bestScore": 51.9,
-   "bestLocation": "VINSTRA DEGNHVILEPLASS NEDRE, KAMERA 2 - RETNING VEST"
+   "bestLocation": "VINSTRA DEGNHVILEPLASS NEDRE, KAMERA 2 - RETNING VEST",
+   "clipTop": "3000759_1",
+   "clipScore": 0.7937,
+   "clipMargin": 0.0948
   },
   {
    "rkey": "3mvxdwldkip2v",
@@ -869,7 +1121,10 @@
    "reason": "low score 28.6; low margin 1.0",
    "bestCamera": "3000957_1",
    "bestScore": 28.6,
-   "bestLocation": "FV82 HADSELBRUA (4moh)"
+   "bestLocation": "FV82 HADSELBRUA (4moh)",
+   "clipTop": "3000895_1",
+   "clipScore": 0.7563,
+   "clipMargin": 0.0037
   },
   {
    "rkey": "3mweevwny4i2s",
@@ -879,7 +1134,10 @@
    "reason": "low score 45.2",
    "bestCamera": "0529002_1",
    "bestScore": 45.2,
-   "bestLocation": "RV4 STRYKEN : EE"
+   "bestLocation": "RV4 STRYKEN : EE",
+   "clipTop": "3001023_1",
+   "clipScore": 0.8601,
+   "clipMargin": 0.0124
   },
   {
    "rkey": "3mwgti6pes72m",
@@ -889,7 +1147,10 @@
    "reason": "low score 25.0; low margin 0.0",
    "bestCamera": "1129008_1",
    "bestScore": 25.0,
-   "bestLocation": "RV13 ARDAL (6moh - RETNING TAU )"
+   "bestLocation": "RV13 ARDAL (6moh - RETNING TAU )",
+   "clipTop": "3000620_1",
+   "clipScore": 0.7693,
+   "clipMargin": 0.0085
   },
   {
    "rkey": "3mwioeqzohi2w",
@@ -899,7 +1160,10 @@
    "reason": "low score 49.1",
    "bestCamera": "1429040_1",
    "bestScore": 49.1,
-   "bestLocation": "FV613 DRAGSVIK ----= 4 ~ OF A OO I ALL , T"
+   "bestLocation": "FV613 DRAGSVIK ----= 4 ~ OF A OO I ALL , T",
+   "clipTop": "1429040_1",
+   "clipScore": 0.8313,
+   "clipMargin": 0.0264
   }
  ]
 }
