@@ -4,6 +4,8 @@ Live map: **https://turbolego.github.io/gul-bil-bluesky/**
 
 A map of Norway showing where the Yellow Car Bot (`@gulbilbot.bsky.social`) posted yellow cars, with a count per public road webcam, a leaderboard, and the full 929-camera network available as a toggle.
 
+For the one-time 725-post OCR backfill, see [BACKFILL_OCR.md](BACKFILL_OCR.md).
+
 ## Data coverage — read this first
 
 The scoreboard contains **105 posts mapped to 53 cameras**, from **4 October 2026 to 30 December 2026**:
