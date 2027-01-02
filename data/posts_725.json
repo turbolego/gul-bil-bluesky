@@ -188,11 +188,18 @@
   "text": "GUL BIL!",
   "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:xxxrvucygtttimdosojnojep/bafkreied7yrjahnwfxrg265yt33jtwx2eri4uxqjifjkeesz4slisqd6fm",
   "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:xxxrvucygtttimdosojnojep/bafkreied7yrjahnwfxrg265yt33jtwx2eri4uxqjifjkeesz4slisqd6fm",
-  "camera": null,
-  "confirmed": false,
-  "needs_review": true,
-  "source": "clip/unmatched",
-  "reviewReason": "low score 41.4; low margin 2.4"
+  "camera": "0629001_1",
+  "confirmed": true,
+  "needs_review": false,
+  "source": "ocr",
+  "ocrText": "E18 Lierskogen 1 (202moh - retning Oslo)",
+  "ocrLocation": "E18 Lierskogen 1 (202moh - retning Oslo)",
+  "ocrTimestamp": "",
+  "ocrConfidence": 100,
+  "ocrScore": 100.0,
+  "ocrRunnerUp": "0629001_2",
+  "ocrMargin": 22.5,
+  "ocrMethod": "ocr"
  },
  {
   "uri": "at://did:plc:xxxrvucygtttimdosojnojep/app.bsky.feed.post/3lxrsbb4dpx25",

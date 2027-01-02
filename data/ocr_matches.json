@@ -365,52 +365,20 @@
   "postUri": "at://did:plc:xxxrvucygtttimdosojnojep/app.bsky.feed.post/3lxcqrtbu5m2h",
   "rkey": "3lxcqrtbu5m2h",
   "postAt": "2025-08-26T14:42:47.980010Z",
-  "ocrText": "au ee Se ee 5",
-  "ocrLocation": "au ee Se ee 5",
+  "ocrText": "E18 Lierskogen 1 (202moh - retning Oslo)",
+  "ocrLocation": "E18 Lierskogen 1 (202moh - retning Oslo)",
   "ocrTimestamp": "",
-  "ocrConfidence": 0.0,
+  "ocrConfidence": 100,
   "method": "ocr",
-  "camera": null,
-  "webcamCamera": null,
-  "webcamText": "",
-  "score": 41.4,
-  "runnerUp": "1229010_1",
-  "runnerScore": 39.0,
-  "margin": 2.4,
-  "status": "review",
-  "note": "low score 41.4; low margin 2.4",
-  "candidates": [
-   {
-    "cameraId": "0529002_1",
-    "score": 41.4,
-    "location": "RV4 STRYKEN : EE",
-    "tsRatio": 53.8
-   },
-   {
-    "cameraId": "1229010_1",
-    "score": 39.0,
-    "location": "SA HE A 2 GOES EPS WIR] AR A",
-    "tsRatio": 38.9
-   },
-   {
-    "cameraId": "1829028_1",
-    "score": 35.9,
-    "location": "FV76 TOSENFJELLET (405moh)",
-    "tsRatio": 33.3
-   },
-   {
-    "cameraId": "3001060_1",
-    "score": 35.9,
-    "location": "FV17 NESNA FERJEKAI (3moh)",
-    "tsRatio": 27.8
-   },
-   {
-    "cameraId": "1429047_1",
-    "score": 35.6,
-    "location": "E39 REED (82moh - RETNING SKEI )",
-    "tsRatio": 33.3
-   }
-  ]
+  "camera": "0629001_1",
+  "webcamCamera": "0629001_1",
+  "webcamText": "E18 LIERSKOGEN 1 (202moh - RETNING OSLO)",
+  "score": 100.0,
+  "runnerUp": "0629001_2",
+  "runnerScore": 77.5,
+  "margin": 22.5,
+  "status": "confirmed",
+  "note": ""
  },
  {
   "postUri": "at://did:plc:xxxrvucygtttimdosojnojep/app.bsky.feed.post/3m36qqtaxky2u",

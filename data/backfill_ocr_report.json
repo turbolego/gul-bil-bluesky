@@ -1,12 +1,12 @@
 {
- "generatedAt": "2027-01-02T20:35:28.576951+00:00",
+ "generatedAt": "2027-01-02T20:44:25.572877+00:00",
  "posts": 725,
- "withCamera": 639,
- "review": 86,
+ "withCamera": 640,
+ "review": 85,
  "sourceCounts": {
   "log_uri": 100,
   "log_time": 0,
-  "ocr": 534
+  "ocr": 535
  },
  "discrepancies": [],
  "holdout": {
@@ -26,8 +26,8 @@
  },
  "ocrMatches": {
   "total": 725,
-  "confirmed": 639,
-  "review": 86
+  "confirmed": 640,
+  "review": 85
  },
  "reviewQueue": [
   {
@@ -42,19 +42,6 @@
    "clipTop": "3001011_1",
    "clipScore": 0.8188,
    "clipMargin": 0.0068
-  },
-  {
-   "rkey": "3lxcqrtbu5m2h",
-   "uri": "at://did:plc:xxxrvucygtttimdosojnojep/app.bsky.feed.post/3lxcqrtbu5m2h",
-   "at": "2025-08-26T14:42:47.980010Z",
-   "ocrLocation": "au ee Se ee 5",
-   "reason": "low score 41.4; low margin 2.4",
-   "bestCamera": "0529002_1",
-   "bestScore": 41.4,
-   "bestLocation": "RV4 STRYKEN : EE",
-   "clipTop": "1829023_1",
-   "clipScore": 0.8368,
-   "clipMargin": 0.0287
   },
   {
    "rkey": "3m2al5rec662c",
