@@ -36,6 +36,7 @@ import time
 import urllib.parse
 import urllib.request
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 import numpy as np
@@ -156,14 +157,25 @@ def download_refs(markers, outdir=TEMP / "refs", force=False):
         else:
             todo.append(cam)
     log(f"refs: {len(paths)} cached, {len(todo)} to download")
-    for i, cam in enumerate(todo, 1):
+
+    def fetch_one(cam):
         try:
             download_image(IMAGES + cam, outdir / f"{cam}.jpg")
-            paths[cam] = outdir / f"{cam}.jpg"
+            return cam, True, None
         except Exception as exc:  # noqa: BLE001
-            log(f"REF DOWNLOAD FAIL {cam}: {exc}")
-        if i % 100 == 0:
-            log(f"refs downloaded {i}/{len(todo)}")
+            return cam, False, str(exc)
+
+    if todo:
+        with ThreadPoolExecutor(max_workers=12) as ex:
+            futures = {ex.submit(fetch_one, cam): cam for cam in todo}
+            for i, fu in enumerate(as_completed(futures), 1):
+                cam, ok, err = fu.result()
+                if ok:
+                    paths[cam] = outdir / f"{cam}.jpg"
+                else:
+                    log(f"REF DOWNLOAD FAIL {cam}: {err}")
+                if i % 100 == 0:
+                    log(f"refs downloaded {i}/{len(todo)}")
     missing = sorted(set(markers) - set(paths))
     if missing:
         raise RuntimeError(f"missing webcam images: {missing[:10]} ({len(missing)})")
@@ -189,7 +201,7 @@ class RefIndex:
     def __init__(self, paths, sift):
         self.paths = paths
         self.gray = {cam: gray64(p) for cam, p in paths.items()}
-        self.coarse = np.stack([coarse16(g) for g in self.gray.values()])
+        self.coarse = np.stack([coarse16(g).ravel() for g in self.gray.values()])
         self.cams = list(self.gray)
         self.sift = sift
 
