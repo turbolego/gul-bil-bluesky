@@ -39,7 +39,13 @@ def embed_paths(paths, model, processor, batch_size=16):
                 batch.append(im.convert("RGB"))
         inputs = processor(images=batch, return_tensors="pt").to(DEVICE)
         with torch.no_grad():
-            feats = model.get_image_features(**inputs)
+            feats = model.get_image_features(pixel_values=inputs["pixel_values"])
+        if not torch.is_tensor(feats):
+            # Newer transformers returns a model output object.
+            feats = getattr(feats, "image_embeds", None)
+        if not torch.is_tensor(feats):
+            vision = model.vision_model(pixel_values=inputs["pixel_values"])
+            feats = model.projection(vision[1])
         feats = torch.nn.functional.normalize(feats, dim=-1)
         vectors.append(feats.cpu())
         if (i // batch_size) % 10 == 0:
