@@ -58,12 +58,13 @@ def embed_paths(paths, model, processor, batch_size=16):
         inputs = processor(images=batch, return_tensors="pt").to(DEVICE)
         with torch.no_grad():
             feats = model.get_image_features(pixel_values=inputs["pixel_values"])
-        if not torch.is_tensor(feats):
-            feats = getattr(feats, "image_embeds", None)
-        if not torch.is_tensor(feats):
-            vision = model.vision_model(pixel_values=inputs["pixel_values"])
-            feats = model.visual_projection(vision[1])
-        vectors.append(torch.nn.functional.normalize(feats, dim=-1).cpu().numpy())
+            if not torch.is_tensor(feats):
+                feats = getattr(feats, "image_embeds", None)
+            if not torch.is_tensor(feats):
+                vision = model.vision_model(pixel_values=inputs["pixel_values"])
+                feats = model.visual_projection(vision[1])
+            feats = torch.nn.functional.normalize(feats, dim=-1).cpu().numpy()
+        vectors.append(feats)
         if (i // batch_size) % 5 == 0:
             log(f"embedded {min(i + batch_size, len(paths))}/{len(paths)} "
                 f"elapsed {time.time()-t0:.1f}s")
