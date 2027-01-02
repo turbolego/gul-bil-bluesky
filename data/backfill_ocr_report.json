@@ -1,12 +1,12 @@
 {
- "generatedAt": "2027-01-02T20:44:25.572877+00:00",
+ "generatedAt": "2027-01-02T20:57:00.968935+00:00",
  "posts": 725,
- "withCamera": 640,
- "review": 85,
+ "withCamera": 642,
+ "review": 83,
  "sourceCounts": {
   "log_uri": 100,
   "log_time": 0,
-  "ocr": 535
+  "ocr": 537
  },
  "discrepancies": [],
  "holdout": {
@@ -26,8 +26,8 @@
  },
  "ocrMatches": {
   "total": 725,
-  "confirmed": 640,
-  "review": 85
+  "confirmed": 642,
+  "review": 83
  },
  "reviewQueue": [
   {
@@ -55,19 +55,6 @@
    "clipTop": "3000626_1",
    "clipScore": 0.8507,
    "clipMargin": 0.0223
-  },
-  {
-   "rkey": "3m2n5gd5gah2d",
-   "uri": "at://did:plc:xxxrvucygtttimdosojnojep/app.bsky.feed.post/3m2n5gd5gah2d",
-   "at": "2025-10-07T22:11:12.861172Z",
-   "ocrLocation": "E8 Sandvikeidet a - oe sone gy 7. ~S —",
-   "reason": "low score 56.1",
-   "bestCamera": "1900178_1",
-   "bestScore": 56.1,
-   "bestLocation": "E8 SANDVIKEIDET (74moh - RETNING RAMFJORDBOTN)",
-   "clipTop": "1129027_2",
-   "clipScore": 0.8503,
-   "clipMargin": 0.0068
   },
   {
    "rkey": "3m2tui6s5zy2h",
@@ -1069,19 +1056,6 @@
    "clipTop": "1129016_1",
    "clipScore": 0.8622,
    "clipMargin": 0.0291
-  },
-  {
-   "rkey": "3mvij4ewewl2z",
-   "uri": "at://did:plc:xxxrvucygtttimdosojnojep/app.bsky.feed.post/3mvij4ewewl2z",
-   "at": "2026-09-14T16:17:19.346751Z",
-   "ocrLocation": "_ Dale degnhvileplass. Saas cl Stee ag Se i BS a ee",
-   "reason": "low score 51.9; low margin 0.5",
-   "bestCamera": "3001144_2",
-   "bestScore": 51.9,
-   "bestLocation": "VINSTRA DEGNHVILEPLASS NEDRE, KAMERA 2 - RETNING VEST",
-   "clipTop": "3000759_1",
-   "clipScore": 0.7937,
-   "clipMargin": 0.0948
   },
   {
    "rkey": "3mvxdwldkip2v",
