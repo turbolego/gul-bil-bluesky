@@ -356,46 +356,48 @@ def write_derived(posts):
 
 
 def merge_log_rows(new_posts, old_posts):
-    """Keep the authoritative camera/run/index from data/posts.json for known URIs."""
-    old_by_uri = {p["uri"]: p for p in old_posts if p.get("uri")}
-    old_log_only = [p for p in old_posts if not p.get("uri")]
-    out = []
-    seen = set()
-    for p in new_posts:
-        if p["uri"] in old_by_uri:
-            p.update(old_by_uri[p["uri"]])
-            if str(p.get("source", "")).startswith("github"):
-                p["source"] = "github-log"
-        if p["uri"] in seen:
+    """Combine the existing posts with newly matched posts.
+
+    Log-known URIs from old rows are authoritative, but their run/index fields
+    are preserved.  Log-only old rows (no URI) are replaced by the feed post
+    that carries the same timestamp and a camera, so the final list has URIs.
+    """
+    out = {p["uri"]: p for p in old_posts if p.get("uri")}
+    old_log = [p for p in old_posts if not p.get("uri")]
+    covered_log = set()
+    for old in old_log:
+        at = old.get("at") or old.get("time")
+        if not at:
             continue
-        seen.add(p["uri"])
-        out.append(p)
-    # Log-only rows from the old dataset: match them to feed posts by time.
-    if old_log_only:
-        for old in old_log_only:
-            at = old.get("at")
-            if not at:
+        for p in new_posts:
+            if not p.get("camera"):
                 continue
-            matches = [p for p in new_posts if abs((_ts(at) - _ts(p["at"])) / np.timedelta64(1, "s")) <= 600]
-            if matches:
-                # Keep the earliest feed post at/near the log time.
-                matches.sort(key=lambda p: abs((_ts(at) - _ts(p["at"])) / np.timedelta64(1, "s")))
-                p = matches[0]
-                p["camera"] = old["camera"]
-                p["source"] = "github-log"
-                p["method"] = "log-time"
-                p["score"] = 1.0
-                p["runner_up"] = None
-                p["runner_score"] = None
-    # Final dedupe by URI (log-only merges may add a duplicate).
-    seen = set()
-    unique = []
-    for p in sorted(out, key=lambda x: x.get("at") or ""):
-        if p["uri"] in seen:
-            continue
-        seen.add(p["uri"])
-        unique.append(p)
-    return unique
+            try:
+                delta = abs((_ts(at) - _ts(p["at"])) / np.timedelta64(1, "s"))
+            except Exception:
+                delta = 10**9
+            if delta <= 600:
+                covered_log.add(id(old))
+                break
+    for p in new_posts:
+        old = out.get(p["uri"])
+        if old is None:
+            out[p["uri"]] = p
+        else:
+            # Keep a log-authoritative row when the new match is SIFT; keep
+            # run/index from the old row if present.
+            if str(p.get("source", "")).startswith("github") or not old.get("camera"):
+                merged = dict(p)
+                for key in ("run", "index"):
+                    if key in old:
+                        merged[key] = old[key]
+                out[p["uri"]] = merged
+    for old in old_log:
+        if id(old) not in covered_log:
+            # No URI, but keep it rather than silently dropping history.
+            key = f"__log__{old.get('run')}_{old.get('index')}"
+            out[key] = old
+    return sorted(out.values(), key=lambda x: x.get("at") or "")
 
 
 def main(argv=None):
