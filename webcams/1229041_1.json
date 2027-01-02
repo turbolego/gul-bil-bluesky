@@ -1,0 +1,16 @@
+{
+ "cameraId": "1229041_1",
+ "lat": 60.36426,
+ "lon": 5.6942487,
+ "place": "Tysse vest",
+ "orientation": "Eikelandsosen",
+ "road": "F48",
+ "county": 46,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1229041_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/60.3642612,5.6942489/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

@@ -1,0 +1,16 @@
+{
+ "cameraId": "3001058_1",
+ "lat": 68.498665,
+ "lon": 14.801337,
+ "place": "Melbu ferjekai",
+ "orientation": "",
+ "road": "F82",
+ "county": 18,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3001058_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/68.4986669,14.8013371/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": false,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

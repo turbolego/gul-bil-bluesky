@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000412_1",
+ "lat": 62.012627,
+ "lon": 7.8243804,
+ "place": "Billingen",
+ "orientation": "Lom",
+ "road": "R15",
+ "county": 34,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000412_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/62.0126248,7.8243806/",
+ "lastUpdate": "2027-01-02T12:23:26+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

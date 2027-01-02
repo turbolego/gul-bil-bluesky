@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000627_1",
+ "lat": 66.62196,
+ "lon": 13.4581995,
+ "place": "Straumdalen",
+ "orientation": "Jektvik",
+ "road": "F17",
+ "county": 18,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000627_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/66.6219655,13.4581993/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

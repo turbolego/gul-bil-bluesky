@@ -1,0 +1,16 @@
+{
+ "cameraId": "0929005_2",
+ "lat": 59.640755,
+ "lon": 7.4554515,
+ "place": "Bjåen",
+ "orientation": "Hovden",
+ "road": "R9",
+ "county": 42,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/0929005_2",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/59.6407546,7.4554513/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": false,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

@@ -1,0 +1,16 @@
+{
+ "cameraId": "0229034_1",
+ "lat": 60.14646,
+ "lon": 11.493878,
+ "place": "Folmo",
+ "orientation": "",
+ "road": "F175",
+ "county": 32,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/0229034_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/60.1464629,11.4938779/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesUnavailableDueToCameraFault",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

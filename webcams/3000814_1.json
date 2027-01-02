@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000814_1",
+ "lat": 68.47642,
+ "lon": 17.741865,
+ "place": "Trollvatnet",
+ "orientation": "Trældal",
+ "road": "E10",
+ "county": 18,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000814_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/68.4764187,17.7418643/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

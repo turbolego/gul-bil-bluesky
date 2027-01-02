@@ -1,0 +1,16 @@
+{
+ "cameraId": "1229042_1",
+ "lat": 59.625034,
+ "lon": 5.484836,
+ "place": "Sveio",
+ "orientation": "Haugesund",
+ "road": "E39",
+ "county": 46,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1229042_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/59.6250334,5.484836/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesUnavailableDueToCameraFault",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

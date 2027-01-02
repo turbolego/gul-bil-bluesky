@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000956_2",
+ "lat": 68.52945,
+ "lon": 15.766105,
+ "place": "Gullesfjord",
+ "orientation": "Sortland",
+ "road": "E10",
+ "county": 55,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000956_2",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/68.5294514,15.7661051/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": false,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

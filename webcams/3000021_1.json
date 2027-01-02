@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000021_1",
+ "lat": 61.137638,
+ "lon": 8.81728,
+ "place": "Ryfoss",
+ "orientation": "Fagernes",
+ "road": "E16",
+ "county": 34,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000021_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/61.1376385,8.8172799/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

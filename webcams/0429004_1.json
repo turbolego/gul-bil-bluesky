@@ -1,0 +1,16 @@
+{
+ "cameraId": "0429004_1",
+ "lat": 60.102226,
+ "lon": 12.062701,
+ "place": "Sigernessjøen",
+ "orientation": "Kongsvinger",
+ "road": "R2",
+ "county": 34,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/0429004_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/60.1022281,12.0627014/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

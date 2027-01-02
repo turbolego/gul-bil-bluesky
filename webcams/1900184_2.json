@@ -1,0 +1,16 @@
+{
+ "cameraId": "1900184_2",
+ "lat": 68.62693,
+ "lon": 16.592138,
+ "place": "Tjeldsundbrua øst",
+ "orientation": "Evenes",
+ "road": "E10",
+ "county": 55,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1900184_2",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/68.6269312,16.5921379/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": false,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

@@ -1,0 +1,16 @@
+{
+ "cameraId": "1129026_1",
+ "lat": 59.023144,
+ "lon": 5.6136994,
+ "place": "Mekjarvik ferjekai",
+ "orientation": "ferjekai",
+ "road": "F521",
+ "county": 11,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1129026_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/59.0231438,5.6136993/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

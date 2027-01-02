@@ -1,0 +1,16 @@
+{
+ "cameraId": "1429001_1",
+ "lat": 61.75048,
+ "lon": 5.946429,
+ "place": "Hyen",
+ "orientation": "Hyen",
+ "road": "F615",
+ "county": 46,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1429001_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/61.750479,5.9464289/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

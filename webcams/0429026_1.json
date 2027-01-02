@@ -1,0 +1,16 @@
+{
+ "cameraId": "0429026_1",
+ "lat": 60.25242,
+ "lon": 12.455704,
+ "place": "Øyermoen",
+ "orientation": "mot Sverige",
+ "road": "E16",
+ "county": 34,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/0429026_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/60.2524179,12.4557036/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

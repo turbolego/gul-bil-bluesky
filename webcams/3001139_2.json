@@ -1,0 +1,16 @@
+{
+ "cameraId": "3001139_2",
+ "lat": 59.087654,
+ "lon": 9.826872,
+ "place": "Grenlandsporten døgnhvileplass",
+ "orientation": "nordvest",
+ "road": "E18",
+ "county": 40,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3001139_2",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/59.0876539,9.8268722/",
+ "lastUpdate": "2027-01-02T12:23:26+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": false,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

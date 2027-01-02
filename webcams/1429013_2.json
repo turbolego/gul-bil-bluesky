@@ -1,0 +1,16 @@
+{
+ "cameraId": "1429013_2",
+ "lat": 61.27194,
+ "lon": 7.7657695,
+ "place": "Brennborg",
+ "orientation": "Øvre Årdal",
+ "road": "F53",
+ "county": 46,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1429013_2",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/61.2719396,7.7657696/",
+ "lastUpdate": "2027-01-02T12:23:26+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

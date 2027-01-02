@@ -1,0 +1,16 @@
+{
+ "cameraId": "1129021_1",
+ "lat": 58.66654,
+ "lon": 5.987335,
+ "place": "Buekrossen",
+ "orientation": "Stavanger",
+ "road": "E39",
+ "county": 11,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1129021_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/58.6665388,5.9873352/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

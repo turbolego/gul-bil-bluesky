@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000004_1",
+ "lat": 63.379303,
+ "lon": 10.316878,
+ "place": "Granåsen",
+ "orientation": "Rosten/E6",
+ "road": "F6650",
+ "county": 50,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000004_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/63.3793012,10.316878/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

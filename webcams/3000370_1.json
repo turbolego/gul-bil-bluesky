@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000370_1",
+ "lat": 58.80975,
+ "lon": 5.7011003,
+ "place": "Brunnholen bru",
+ "orientation": "Skjeveland",
+ "road": "F505",
+ "county": 11,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000370_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/58.8097481,5.7011004/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

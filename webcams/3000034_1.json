@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000034_1",
+ "lat": 62.65161,
+ "lon": 7.0851026,
+ "place": "Vestnes ferjekai",
+ "orientation": "Vestnes",
+ "road": "E39",
+ "county": 15,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000034_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/62.6516129,7.0851025/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

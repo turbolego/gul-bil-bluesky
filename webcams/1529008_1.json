@@ -1,0 +1,16 @@
+{
+ "cameraId": "1529008_1",
+ "lat": 62.53249,
+ "lon": 6.948895,
+ "place": "Ørskogfjellet",
+ "orientation": "Vestnes",
+ "road": "E39",
+ "county": 15,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1529008_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/62.5324891,6.9488951/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

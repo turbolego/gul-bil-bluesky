@@ -1,0 +1,16 @@
+{
+ "cameraId": "1729004_1",
+ "lat": 64.33303,
+ "lon": 12.341113,
+ "place": "Tjennaråsen",
+ "orientation": "Grong",
+ "road": "E6",
+ "county": 50,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1729004_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/64.3330304,12.3411135/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

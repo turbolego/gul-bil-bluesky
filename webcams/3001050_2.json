@@ -1,0 +1,16 @@
+{
+ "cameraId": "3001050_2",
+ "lat": 65.54786,
+ "lon": 13.378075,
+ "place": "Svenningåsen",
+ "orientation": "Majavatn",
+ "road": "E6",
+ "county": 18,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3001050_2",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/65.5478604,13.3780746/",
+ "lastUpdate": "2027-01-02T12:23:26+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": false,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

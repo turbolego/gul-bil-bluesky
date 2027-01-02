@@ -1,0 +1,16 @@
+{
+ "cameraId": "3001156_1",
+ "lat": 62.014713,
+ "lon": 7.666603,
+ "place": "Strynefjellet Grotåa Vind/Kamera",
+ "orientation": "Grotli",
+ "road": "R15",
+ "county": 34,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3001156_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/62.0147136,7.6666029/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": false,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

@@ -1,0 +1,16 @@
+{
+ "cameraId": "1429011_1",
+ "lat": 61.079605,
+ "lon": 7.847677,
+ "place": "Borgund",
+ "orientation": "Lærdal",
+ "road": "E16",
+ "county": 46,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1429011_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/61.0796042,7.8476772/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

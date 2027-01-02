@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000883_1",
+ "lat": 70.293564,
+ "lon": 23.535969,
+ "place": "Maribukt vegbom",
+ "orientation": "Korsfjorden",
+ "road": "F8830",
+ "county": 56,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000883_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/70.2935666,23.5359692/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000011_1",
+ "lat": 61.010353,
+ "lon": 10.145307,
+ "place": "Vingromåsen",
+ "orientation": "Dokka",
+ "road": "F250",
+ "county": 34,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000011_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/61.0103546,10.1453064/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

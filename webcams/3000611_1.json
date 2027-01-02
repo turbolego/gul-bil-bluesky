@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000611_1",
+ "lat": 58.11668,
+ "lon": 7.8418107,
+ "place": "Monankrysset",
+ "orientation": "Kristiansand",
+ "road": "E39",
+ "county": 42,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000611_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/58.1166786,7.8418106/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

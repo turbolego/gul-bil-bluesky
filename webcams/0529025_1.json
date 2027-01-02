@@ -1,0 +1,16 @@
+{
+ "cameraId": "0529025_1",
+ "lat": 60.791134,
+ "lon": 10.400216,
+ "place": "Vardalsåsen",
+ "orientation": "Gjøvik",
+ "road": "F33",
+ "county": 34,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/0529025_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/60.7911341,10.4002165/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

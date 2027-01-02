@@ -1,0 +1,16 @@
+{
+ "cameraId": "1129005_1",
+ "lat": 59.418114,
+ "lon": 5.448595,
+ "place": "Aksdal sør",
+ "orientation": "Aksdal",
+ "road": "E39",
+ "county": 11,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1129005_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/59.4181149,5.4485951/",
+ "lastUpdate": "2027-01-02T12:23:26+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

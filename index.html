@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gul Bil Scoreboard — yellow cars on Norwegian roads</title>
+<meta name="description" content="A scoreboard map of Norway showing where the GUL BIL bot posted yellow cars, with per-camera counts.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  :root {
+    --bg: #010409;
+    --panel: #0b1220;
+    --panel-2: #0f1a2b;
+    --line: #1b2a3f;
+    --text: #e6edf3;
+    --muted: #93a4b8;
+    --dim: #6b7c93;
+    --yellow: #facc15;
+    --amber: #f59e0b;
+    --orange: #fb923c;
+    --red: #f43f5e;
+    --green: #34d399;
+    --shadow: 0 12px 40px rgba(0,0,0,.45);
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 14px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    overflow: hidden;
+  }
+  a { color: var(--yellow); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+  #app { display: grid; grid-template-columns: 380px 1fr; grid-template-rows: 58px 1fr; height: 100vh; height: 100dvh; }
+
+  header {
+    grid-column: 1 / -1;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0 18px;
+    border-bottom: 1px solid var(--line);
+    background: linear-gradient(90deg, #0b1220, #070d16);
+    z-index: 500;
+  }
+  .logo {
+    width: 26px; height: 26px; border-radius: 8px;
+    background: linear-gradient(135deg, var(--yellow), #f59e0b);
+    display: grid; place-items: center;
+    color: #0b1220; font-weight: 900; font-size: 15px;
+    box-shadow: 0 0 18px rgba(250,204,21,.35);
+    flex: none;
+  }
+  header h1 { font-size: 15px; margin: 0; letter-spacing: .02em; white-space: nowrap; }
+  header h1 span { color: var(--yellow); }
+  header .sub { color: var(--muted); font-size: 12px; white-space: nowrap; }
+  header .spacer { flex: 1; }
+  .pill {
+    font-size: 11px; color: var(--muted);
+    border: 1px solid var(--line); border-radius: 999px;
+    padding: 4px 10px; white-space: nowrap;
+  }
+  .pill b { color: var(--text); }
+
+  main { grid-column: 1 / -1; display: grid; grid-template-columns: 380px 1fr; min-height: 0; }
+
+  aside {
+    border-right: 1px solid var(--line);
+    background: var(--panel);
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .scroll { overflow: auto; padding: 16px; }
+  .scroll::-webkit-scrollbar { width: 9px; }
+  .scroll::-webkit-scrollbar-thumb { background: #1c2b41; border-radius: 9px; }
+
+  .notice {
+    border: 1px solid rgba(250,204,21,.35);
+    background: rgba(250,204,21,.08);
+    border-radius: 12px;
+    padding: 11px 12px;
+    margin-bottom: 14px;
+    font-size: 12px;
+    color: #f3e2a8;
+  }
+  .notice b { color: var(--yellow); }
+  .notice .dim { color: #c9b987; }
+
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-bottom: 16px; }
+  .stat {
+    background: var(--panel-2);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 10px 11px;
+  }
+  .stat .k { color: var(--dim); font-size: 10px; text-transform: uppercase; letter-spacing: .08em; }
+  .stat .v { font-size: 21px; font-weight: 750; line-height: 1.1; margin-top: 2px; }
+  .stat .v small { font-size: 11px; color: var(--muted); font-weight: 500; }
+
+  h2 {
+    font-size: 11px; text-transform: uppercase; letter-spacing: .12em;
+    color: var(--dim); margin: 18px 0 9px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+  #list { display: flex; flex-direction: column; gap: 7px; }
+  .row {
+    display: grid;
+    grid-template-columns: 26px 1fr auto;
+    gap: 10px;
+    align-items: center;
+    background: var(--panel-2);
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    padding: 9px 10px;
+    cursor: pointer;
+    transition: border-color .15s, transform .15s;
+  }
+  .row:hover { border-color: rgba(250,204,21,.45); transform: translateY(-1px); }
+  .row .rank {
+    color: var(--dim); font-size: 12px; font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .row .name { min-width: 0; }
+  .row .name .cam { font-size: 12px; font-weight: 650; }
+  .row .name .place { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .row .count { font-size: 17px; font-weight: 800; color: var(--yellow); font-variant-numeric: tabular-nums; }
+  .row .count small { font-size: 10px; color: var(--dim); font-weight: 500; }
+  .bar { grid-column: 2 / 4; height: 3px; background: #101c2e; border-radius: 3px; overflow: hidden; margin-top: -2px; }
+  .bar i { display: block; height: 100%; background: linear-gradient(90deg, #f59e0b, var(--yellow)); border-radius: 3px; }
+
+  .toolbar { display: flex; gap: 8px; margin: 12px 0 4px; flex-wrap: wrap; }
+  .toolbar select, .toolbar button {
+    background: var(--panel-2); color: var(--text);
+    border: 1px solid var(--line); border-radius: 9px;
+    padding: 7px 9px; font-size: 12px; font: inherit; cursor: pointer;
+  }
+  .toolbar button:hover, .toolbar select:hover { border-color: rgba(250,204,21,.4); }
+  .toolbar button.active { border-color: var(--yellow); color: var(--yellow); }
+
+  #map { min-height: 0; height: 100%; background: #070d16; }
+  .leaflet-container { font: inherit; background: #070d16; }
+  .leaflet-control-zoom a { background: #0b1220 !important; color: var(--text) !important; border-color: var(--line) !important; }
+  .leaflet-bar { border: 1px solid var(--line) !important; border-radius: 10px !important; overflow: hidden; }
+  .leaflet-bar a { background: transparent !important; }
+  .leaflet-bar a:hover { background: #101c2e !important; }
+  .leaflet-control-attribution {
+    background: rgba(1,4,9,.82) !important; color: var(--dim) !important;
+    font-size: 10px !important;
+  }
+  .leaflet-control-attribution a { color: #b9c6d6 !important; }
+
+  .cam-popup .cam-title { font-weight: 750; font-size: 13px; }
+  .cam-popup .cam-place { color: var(--muted); font-size: 11px; margin: 1px 0 7px; }
+  .cam-popup .big { font-size: 20px; font-weight: 800; color: var(--yellow); }
+  .cam-popup .big small { font-size: 11px; color: var(--dim); font-weight: 500; }
+  .cam-popup .meta { font-size: 11px; color: var(--muted); margin: 3px 0; }
+  .cam-popup .links { display: flex; gap: 10px; margin-top: 7px; font-size: 11px; }
+
+  .empty { color: var(--muted); font-size: 12px; padding: 10px 2px; }
+  details { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; font-size: 11.5px; color: var(--muted); }
+  details summary { cursor: pointer; color: var(--text); font-size: 12px; }
+  details .dim { color: var(--dim); }
+  details ul { margin: 8px 0 0; padding-left: 18px; }
+  details code { color: #c8d3e0; }
+
+  #offline {
+    display: none; margin: 10px 2px; color: var(--red); font-size: 12px;
+  }
+
+  @media (max-width: 900px) {
+    body { overflow: auto; }
+    #app { display: block; height: auto; }
+    header { position: sticky; top: 0; }
+    main { display: flex; flex-direction: column; }
+    aside { order: 0; border-right: 0; border-top: 1px solid var(--line); }
+    #map { order: -1; height: 58vh; min-height: 340px; }
+    .scroll { overflow: visible; padding: 14px 16px 30px; }
+    header .sub, header .pill#envPill { display: none; }
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="logo">GUL</div>
+    <h1>Gul Bil <span>Scoreboard</span></h1>
+    <div class="sub">Yellow car posts mapped to Norwegian public road cameras</div>
+    <div class="spacer"></div>
+    <div class="pill" id="envPill">loading…</div>
+  </header>
+
+  <main>
+    <aside>
+      <div class="scroll">
+        <div class="notice" id="notice">
+          <b>Coverage note.</b> This build shows <b id="noticePosts">105</b> posts from
+          <span id="noticeRange">4 Oct – 30 Dec 2026</span>.
+          The account reports 725 posts in total. The public Bluesky search API here returns only the newest 100 posts,
+          and GitHub Action logs/artifacts expire, so older posts are outside this dataset.
+        </div>
+
+        <div class="stats">
+          <div class="stat"><div class="k">Yellow car posts</div><div class="v" id="statPosts">–</div></div>
+          <div class="stat"><div class="k">Cameras</div><div class="v" id="statCameras">–</div></div>
+          <div class="stat"><div class="k">Top camera</div><div class="v" id="statTop">–</div></div>
+          <div class="stat"><div class="k">Top count</div><div class="v" id="statTopCount">–</div></div>
+        </div>
+
+        <h2>Leaderboard</h2>
+        <div class="toolbar">
+          <select id="minCount" aria-label="Minimum posts">
+            <option value="1">All posts</option>
+            <option value="2">2+ posts</option>
+            <option value="3">3+ posts</option>
+            <option value="5">5+ posts</option>
+          </select>
+          <button id="focusTop" type="button">Focus top 10</button>
+          <button id="toggleAll" type="button" aria-pressed="false">All cameras</button>
+        </div>
+        <div id="list"></div>
+        <div id="offline"></div>
+
+        <details>
+          <summary>How this data was built</summary>
+          <ul>
+            <li>Each Bluesky post was matched to its GitHub Actions run and log line; the log's camera index maps to <code>valid_webcam_ids.txt</code> line N.</li>
+            <li>Webcam coordinates come from Statens vegvesen's OGC API Features collection <code>datex_3_1:CctvSimple</code> (POINT geometry).</li>
+            <li>One metadata file per webcam ID is stored in <code>webcams/</code>.</li>
+            <li>Posts before the log/artifact retention window are not included.</li>
+          </ul>
+        </details>
+      </div>
+    </aside>
+
+    <div id="map"></div>
+  </main>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const META_URL = "data/meta.json";
+const CARS_URL = "data/yellow_cars.geojson";
+const ALL_URL  = "data/webcams.geojson";
+
+const leafletMap = L.map("map", {
+  center: [62.0, 10.0],
+  zoom: 5,
+  minZoom: 4,
+  maxZoom: 13,
+  worldCopyJump: false,
+  maxBounds: [[54.0, 2.0], [72.5, 32.0]],
+  maxBoundsViscosity: 0.8
+});
+
+// Pin the opening view; some browsers restore a previous map view on reload.
+leafletMap.setView([62.0, 10.0], 5, { animate: false });
+
+const carto = L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+  attribution: "&copy; OpenStreetMap contributors &copy; CARTO",
+  subdomains: "abcd",
+  maxZoom: 19
+}).addTo(leafletMap);
+
+const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  attribution: "&copy; OpenStreetMap contributors",
+  maxZoom: 19
+});
+
+L.control.layers(null, {"Dark (CARTO)": carto, "OSM": osm}, { collapsed: false }).addTo(leafletMap);
+
+const allLayer = L.layerGroup();
+
+const layer = L.layerGroup().addTo(leafletMap);
+const markers = new Map();
+let cars = [];
+let allCameras = [];
+let minCount = 1;
+let ranked = [];
+let allOn = false;
+
+const fmtDate = (s) => {
+  if (!s) return "—";
+  const d = new Date(s);
+  if (isNaN(d)) return s;
+  return d.toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric" });
+};
+const fmtDateTime = (s) => {
+  if (!s) return "—";
+  const d = new Date(s);
+  if (isNaN(d)) return s;
+  return d.toLocaleString("en-GB", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" });
+};
+const escapeHtml = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+const ll = (f) => [f.geometry.coordinates[1], f.geometry.coordinates[0]];
+
+function colorFor(n) {
+  if (n >= 5) return "#f43f5e";
+  if (n >= 3) return "#fb923c";
+  if (n >= 2) return "#f59e0b";
+  return "#facc15";
+}
+function radiusFor(n) {
+  return Math.max(7, Math.min(34, 8 + Math.sqrt(n) * 6));
+}
+
+function popupHtml(f) {
+  const p = f.properties;
+  const links = [];
+  if (p.imageUrl) links.push(`<a href="${escapeHtml(p.imageUrl)}" target="_blank" rel="noopener">Live camera</a>`);
+  links.push(`<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.lat + "," + p.lon)}" target="_blank" rel="noopener">Open in Maps</a>`);
+  return `
+    <div class="cam-popup">
+      <div class="cam-title">${escapeHtml(p.cameraId)}</div>
+      <div class="cam-place">${escapeHtml([p.place, p.road, p.county ? "county " + p.county : ""].filter(Boolean).join(" · "))}</div>
+      <div class="big">${p.count} <small>post${p.count === 1 ? "" : "s"}</small></div>
+      <div class="meta">First: ${fmtDate(p.firstPost)}<br>Last: ${fmtDate(p.lastPost)}</div>
+      <div class="links">${links.join(" · ")}</div>
+    </div>`;
+}
+
+function renderList() {
+  const list = document.getElementById("list");
+  const rows = ranked.filter(f => f.properties.count >= minCount);
+  if (!rows.length) {
+    list.innerHTML = '<div class="empty">No cameras match that minimum count.</div>';
+    return;
+  }
+  const max = rows[0].properties.count;
+  list.innerHTML = rows.map((f, i) => {
+    const p = f.properties;
+    const pct = Math.round((p.count / max) * 100);
+    return `
+      <div class="row" data-cam="${escapeHtml(p.cameraId)}" role="button" tabindex="0" aria-label="${escapeHtml(p.cameraId)} ${p.count} posts">
+        <div class="rank">#${i + 1}</div>
+        <div class="name">
+          <div class="cam">${escapeHtml(p.cameraId)}</div>
+          <div class="place">${escapeHtml([p.place, p.road].filter(Boolean).join(" · ") || "Unknown place")}</div>
+          <div class="bar"><i style="width:${pct}%"></i></div>
+        </div>
+        <div class="count">${p.count}<small> posts</small></div>
+      </div>`;
+  }).join("");
+}
+
+function focusRow(cam) {
+  const f = ranked.find(x => x.properties.cameraId === cam);
+  if (!f) return;
+  leafletMap.setView(ll(f), Math.max(leafletMap.getZoom(), 9), { animate: false });
+  const m = markers.get(cam);
+  if (m) m.openPopup();
+}
+
+document.getElementById("list").addEventListener("click", (e) => {
+  const row = e.target.closest(".row");
+  if (row) focusRow(row.dataset.cam);
+});
+document.getElementById("list").addEventListener("keydown", (e) => {
+  if (e.key !== "Enter" && e.key !== " ") return;
+  const row = e.target.closest(".row");
+  if (row) { e.preventDefault(); focusRow(row.dataset.cam); }
+});
+
+document.getElementById("minCount").addEventListener("change", (e) => {
+  minCount = Number(e.target.value);
+  renderList();
+  paint();
+});
+
+document.getElementById("focusTop").addEventListener("click", () => {
+  const topRows = ranked.slice(0, 10);
+  if (!topRows.length) return;
+  const bounds = L.latLngBounds(topRows.map(ll));
+  leafletMap.fitBounds(bounds, { padding: [40, 40], animate: false });
+});
+
+document.getElementById("toggleAll").addEventListener("click", (e) => {
+  allOn = !allOn;
+  e.currentTarget.setAttribute("aria-pressed", String(allOn));
+  e.currentTarget.classList.toggle("active", allOn);
+  if (allOn) { allLayer.addTo(leafletMap); } else { leafletMap.removeLayer(allLayer); }
+});
+
+function paint() {
+  layer.clearLayers();
+  for (const f of ranked) {
+    const p = f.properties;
+    if (p.count < minCount) continue;
+    const marker = L.circleMarker(ll(f), {
+      radius: radiusFor(p.count),
+      color: colorFor(p.count),
+      weight: 2,
+      fillColor: colorFor(p.count),
+      fillOpacity: 0.82,
+      bubblingMouseEvents: true
+    });
+    marker.bindPopup(popupHtml(f));
+    markers.set(p.cameraId, marker);
+    marker.addTo(layer);
+  }
+}
+
+async function loadJSON(url) {
+  const r = await fetch(url, { cache: "no-cache" });
+  if (!r.ok) throw new Error(url + " → " + r.status);
+  return r.json();
+}
+
+(async function init() {
+  const errBox = document.getElementById("offline");
+  try {
+    const [meta, carsGeo, allGeo] = await Promise.all([
+      loadJSON(META_URL), loadJSON(CARS_URL), loadJSON(ALL_URL)
+    ]);
+    cars = carsGeo.features || [];
+    allCameras = allGeo.features || [];
+    ranked = [...cars].sort((a, b) => b.properties.count - a.properties.count);
+
+    document.getElementById("statPosts").textContent = meta.posts ?? cars.reduce((s, f) => s + f.properties.count, 0);
+    document.getElementById("statCameras").textContent = meta.uniqueCameras ?? cars.length;
+    document.getElementById("statTop").textContent = ranked[0] ? ranked[0].properties.cameraId : "—";
+    document.getElementById("statTopCount").innerHTML = ranked[0] ? `${ranked[0].properties.count}<small> posts</small>` : "—";
+
+    document.getElementById("noticePosts").textContent = meta.posts ?? cars.reduce((s, f) => s + f.properties.count, 0);
+    if (meta.dateRange) {
+      document.getElementById("noticeRange").textContent =
+        `${fmtDate(meta.dateRange.start)} – ${fmtDate(meta.dateRange.end)}`;
+    }
+
+    paint();
+    renderList();
+
+    if (allCameras.length) {
+      for (const f of allCameras) {
+        const p = f.properties;
+        L.circleMarker(ll(f), {
+          radius: 2, color: "transparent", weight: 0,
+          fillColor: "#7d8da3", fillOpacity: 0.55
+        }).bindPopup(`<b>${escapeHtml(p.cameraId)}</b><br>${escapeHtml(p.place || "")} ${escapeHtml(p.road || "")}`)
+          .addTo(allLayer);
+      }
+    }
+
+    // show the most recent post time in the header pill
+    const times = cars.map(f => f.properties.lastPost).filter(Boolean).sort();
+    const pill = document.getElementById("envPill");
+    if (times.length) pill.innerHTML = `<b>${meta.posts ?? "–"}</b> posts · latest ${fmtDate(times[times.length - 1])}`;
+  } catch (err) {
+    console.error(err);
+    errBox.style.display = "block";
+    errBox.textContent = "Could not load data files: " + err.message;
+  }
+})();
+
+// keep the map sized correctly after layout changes
+window.addEventListener("resize", () => leafletMap.invalidateSize());
+</script>
+</body>
+</html>

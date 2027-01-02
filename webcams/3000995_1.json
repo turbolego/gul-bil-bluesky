@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000995_1",
+ "lat": 59.484814,
+ "lon": 11.745612,
+ "place": "Ørje grense",
+ "orientation": "Ørje",
+ "road": "E18",
+ "county": 31,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000995_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/59.4848134,11.7456125/",
+ "lastUpdate": "2027-01-02T12:23:26+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

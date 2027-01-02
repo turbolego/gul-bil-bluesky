@@ -1,0 +1,16 @@
+{
+ "cameraId": "0129001_1",
+ "lat": 59.110416,
+ "lon": 11.275371,
+ "place": "Svinesund",
+ "orientation": "Halden",
+ "road": "F118",
+ "county": 31,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/0129001_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/59.1104168,11.2753707/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

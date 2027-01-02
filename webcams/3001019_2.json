@@ -1,0 +1,16 @@
+{
+ "cameraId": "3001019_2",
+ "lat": 70.33379,
+ "lon": 31.023794,
+ "place": "Domen",
+ "orientation": "Vardø",
+ "road": "E75",
+ "county": 56,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3001019_2",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/70.3337902,31.0237951/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

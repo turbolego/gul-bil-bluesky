@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000592_2",
+ "lat": 62.270203,
+ "lon": 8.164052,
+ "place": "Bjorli",
+ "orientation": "Dombås",
+ "road": "E136",
+ "county": 34,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000592_2",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/62.2702044,8.1640517/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

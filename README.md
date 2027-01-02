@@ -2,6 +2,12 @@
 
 An automated bot that monitors Norwegian traffic cameras for yellow cars and posts them to Bluesky with the classic Norwegian phrase "GUL BIL!" (Yellow Car!).
 
+## Gul Bil scoreboard
+
+Live map: **https://turbolego.github.io/gul-bil-bluesky/**
+
+The scoreboard plots the bot's yellow-car posts on a map of Norway, with a count per public road webcam and a leaderboard. See [SCOREBOARD.md](SCOREBOARD.md) for the data coverage (including the limit of the available Bluesky/Action history), the method, and the per-webcam metadata files.
+
 ## How It Works
 
 1. **Downloads images** from 814 Norwegian traffic cameras

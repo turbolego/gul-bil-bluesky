@@ -1,0 +1,16 @@
+{
+ "cameraId": "1429030_1",
+ "lat": 61.34504,
+ "lon": 7.262432,
+ "place": "Indre Hafslo",
+ "orientation": "Gaupne",
+ "road": "F55",
+ "county": 46,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1429030_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/61.3450394,7.2624322/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

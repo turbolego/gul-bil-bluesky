@@ -1,0 +1,16 @@
+{
+ "cameraId": "0529003_1",
+ "lat": 61.54641,
+ "lon": 10.074637,
+ "place": "Frya",
+ "orientation": "Vinstra",
+ "road": "E6",
+ "county": 34,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/0529003_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/61.5464084,10.0746377/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

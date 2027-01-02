@@ -1,0 +1,16 @@
+{
+ "cameraId": "3001059_1",
+ "lat": 66.48902,
+ "lon": 13.227426,
+ "place": "Kilboghamn Ferjekai",
+ "orientation": "Kilboghamn",
+ "road": "F17",
+ "county": 18,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3001059_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/66.4890237,13.2274255/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": false,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

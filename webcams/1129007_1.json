@@ -1,0 +1,16 @@
+{
+ "cameraId": "1129007_1",
+ "lat": 59.014996,
+ "lon": 6.04917,
+ "place": "Jørpeland",
+ "orientation": "Oanes",
+ "road": "F523",
+ "county": 11,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1129007_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/59.0149943,6.0491702/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

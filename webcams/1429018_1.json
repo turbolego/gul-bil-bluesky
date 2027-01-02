@@ -1,0 +1,16 @@
+{
+ "cameraId": "1429018_1",
+ "lat": 60.941013,
+ "lon": 5.4987783,
+ "place": "Kringla",
+ "orientation": "Oppedal",
+ "road": "E39",
+ "county": 46,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1429018_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/60.9410151,5.4987783/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

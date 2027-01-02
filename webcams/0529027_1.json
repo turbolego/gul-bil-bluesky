@@ -1,0 +1,16 @@
+{
+ "cameraId": "0529027_1",
+ "lat": 61.230892,
+ "lon": 8.234435,
+ "place": "Tyin bom",
+ "orientation": "Tyinkrysset",
+ "road": "F53",
+ "county": 34,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/0529027_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/61.2308919,8.2344352/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

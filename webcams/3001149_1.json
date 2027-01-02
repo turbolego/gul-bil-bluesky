@@ -1,0 +1,16 @@
+{
+ "cameraId": "3001149_1",
+ "lat": 70.6577,
+ "lon": 23.664791,
+ "place": "Klinkastupet",
+ "orientation": "",
+ "road": "R94",
+ "county": 56,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3001149_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/70.6576979,23.6647914/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": false,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

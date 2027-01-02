@@ -1,0 +1,16 @@
+{
+ "cameraId": "3001004_2",
+ "lat": 62.5406,
+ "lon": 6.479502,
+ "place": "Remefjell",
+ "orientation": "Vatne",
+ "road": "F659",
+ "county": 15,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3001004_2",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/62.540598,6.4795023/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

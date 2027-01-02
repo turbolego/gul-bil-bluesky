@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000988_2",
+ "lat": 68.630486,
+ "lon": 16.565825,
+ "place": "Tjeldsundbrua vest",
+ "orientation": "Tjeldsund",
+ "road": "E10",
+ "county": 55,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000988_2",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/68.6304879,16.5658243/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

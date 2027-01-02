@@ -1,0 +1,16 @@
+{
+ "cameraId": "1629024_1",
+ "lat": 63.227917,
+ "lon": 9.385015,
+ "place": "Hemnekjølen",
+ "orientation": "Orkanger",
+ "road": "E39",
+ "county": 50,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1629024_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/63.2279183,9.3850143/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

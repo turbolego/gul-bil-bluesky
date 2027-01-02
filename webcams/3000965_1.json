@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000965_1",
+ "lat": 59.175022,
+ "lon": 9.628406,
+ "place": "Kjørbekk",
+ "orientation": "Porsgrunn",
+ "road": "R36",
+ "county": 40,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000965_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/59.1750217,9.6284059/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

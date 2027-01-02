@@ -1,0 +1,16 @@
+{
+ "cameraId": "1900179_2",
+ "lat": 69.146736,
+ "lon": 20.746624,
+ "place": "Galgo",
+ "orientation": "Finland",
+ "road": "E8",
+ "county": 55,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1900179_2",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/69.146738,20.7466235/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

@@ -1,0 +1,16 @@
+{
+ "cameraId": "3001046_1",
+ "lat": 66.762184,
+ "lon": 13.95174,
+ "place": "Svartistunnelen",
+ "orientation": "Glomfjord",
+ "road": "F17",
+ "county": 18,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3001046_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/66.7621807,13.9517399/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

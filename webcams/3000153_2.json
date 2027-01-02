@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000153_2",
+ "lat": 69.313515,
+ "lon": 20.385342,
+ "place": "Lullemoen",
+ "orientation": "Skibotn",
+ "road": "E8",
+ "county": 55,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000153_2",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/69.3135162,20.3853409/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

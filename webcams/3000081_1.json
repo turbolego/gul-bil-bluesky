@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000081_1",
+ "lat": 63.4272,
+ "lon": 9.947618,
+ "place": "Kjørmoen",
+ "orientation": "Skifter",
+ "road": "F710",
+ "county": 50,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000081_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/63.4271992,9.9476178/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

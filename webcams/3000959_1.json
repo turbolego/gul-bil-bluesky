@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000959_1",
+ "lat": 69.71847,
+ "lon": 29.87174,
+ "place": "Høybuktmoen",
+ "orientation": "Varangerbotn",
+ "road": "E6",
+ "county": 56,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000959_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/69.7184683,29.8717397/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

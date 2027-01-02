@@ -1,0 +1,16 @@
+{
+ "cameraId": "0729011_1",
+ "lat": 59.58323,
+ "lon": 10.175496,
+ "place": "Hanekleiva nord",
+ "orientation": "Tønsberg",
+ "road": "E18",
+ "county": 39,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/0729011_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/59.5832306,10.175496/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

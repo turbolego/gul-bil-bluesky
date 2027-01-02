@@ -1,0 +1,16 @@
+{
+ "cameraId": "1629011_1",
+ "lat": 62.74033,
+ "lon": 11.324527,
+ "place": "Rugeldalen",
+ "orientation": "Røros",
+ "road": "F30",
+ "county": 50,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1629011_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/62.7403314,11.3245272/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

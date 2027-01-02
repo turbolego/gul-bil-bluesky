@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000819_2",
+ "lat": 63.015194,
+ "lon": 7.339931,
+ "place": "Atlanterhavsvegen",
+ "orientation": "Averøy",
+ "road": "F64",
+ "county": 15,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000819_2",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/63.0151945,7.3399312/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

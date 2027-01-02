@@ -1,0 +1,100 @@
+{
+ "title": "Gul Bil scoreboard",
+ "generatedAt": "2026-12-30T20:40:09Z",
+ "posts": 105,
+ "uniqueCameras": 53,
+ "dateRange": {
+  "start": "2026-10-04T15:08:40Z",
+  "end": "2026-12-30T20:40:09Z"
+ },
+ "postsWithBlueskyUri": 100,
+ "postsFromWorkflowLogOnly": 5,
+ "topCameras": [
+  {
+   "cameraId": "1229009_2",
+   "count": 9
+  },
+  {
+   "cameraId": "3000662_1",
+   "count": 9
+  },
+  {
+   "cameraId": "0629020_1",
+   "count": 7
+  },
+  {
+   "cameraId": "3000881_1",
+   "count": 7
+  },
+  {
+   "cameraId": "3000805_1",
+   "count": 6
+  },
+  {
+   "cameraId": "3000930_1",
+   "count": 6
+  },
+  {
+   "cameraId": "3000759_1",
+   "count": 4
+  },
+  {
+   "cameraId": "3000626_1",
+   "count": 4
+  },
+  {
+   "cameraId": "3000615_1",
+   "count": 3
+  },
+  {
+   "cameraId": "3000622_1",
+   "count": 2
+  },
+  {
+   "cameraId": "3000075_1",
+   "count": 2
+  },
+  {
+   "cameraId": "1429039_1",
+   "count": 2
+  },
+  {
+   "cameraId": "3000616_1",
+   "count": 2
+  },
+  {
+   "cameraId": "3000621_1",
+   "count": 2
+  },
+  {
+   "cameraId": "3000618_1",
+   "count": 2
+  },
+  {
+   "cameraId": "1829012_1",
+   "count": 1
+  },
+  {
+   "cameraId": "3000908_1",
+   "count": 1
+  },
+  {
+   "cameraId": "3000631_2",
+   "count": 1
+  },
+  {
+   "cameraId": "1429011_3",
+   "count": 1
+  },
+  {
+   "cameraId": "3000060_1",
+   "count": 1
+  }
+ ],
+ "sources": {
+  "posts": "Bluesky search API (newest 100 posts from @gulbilbot.bsky.social) + GitHub Actions run logs",
+  "cameraLocations": "Statens vegvesen OGC API Features datex_3_1:CctvSimple (POINT geometry)",
+  "cameraIndex": "valid_webcam_ids.txt line N == run log index N"
+ },
+ "coverageNote": "The public Bluesky search endpoint returns only the newest 100 posts (pagination is not available in this environment), and GitHub Action logs/artifacts expire. This dataset covers the posts visible from 2026-10-04 to 2026-12-30; the account reports 725 posts total."
+}

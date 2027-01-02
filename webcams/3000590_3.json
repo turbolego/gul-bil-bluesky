@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000590_3",
+ "lat": 62.010777,
+ "lon": 7.39284,
+ "place": "Breidalen",
+ "orientation": "skifter",
+ "road": "R15",
+ "county": 34,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000590_3",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/62.0107748,7.3928401/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": false,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

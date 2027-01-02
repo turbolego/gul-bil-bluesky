@@ -1,0 +1,16 @@
+{
+ "cameraId": "3001090_2",
+ "lat": 59.778645,
+ "lon": 7.3132854,
+ "place": "Vågsli",
+ "orientation": "Røldal",
+ "road": "E134",
+ "county": 40,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3001090_2",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/59.7786427,7.3132852/",
+ "lastUpdate": "2027-01-02T12:23:25+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": false,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

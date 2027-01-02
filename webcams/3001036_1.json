@@ -1,0 +1,16 @@
+{
+ "cameraId": "3001036_1",
+ "lat": 71.01469,
+ "lon": 25.889393,
+ "place": "Skipsfjorden",
+ "orientation": "",
+ "road": "E69",
+ "county": 56,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3001036_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/71.0146845,25.8893932/",
+ "lastUpdate": "2027-01-02T12:23:26+0100",
+ "status": "videoOrImagesUnavailableDueToCameraFault",
+ "inBotCameraList": false,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

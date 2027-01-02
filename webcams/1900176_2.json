@@ -1,0 +1,16 @@
+{
+ "cameraId": "1900176_2",
+ "lat": 69.14523,
+ "lon": 19.050547,
+ "place": "Heia",
+ "orientation": "Bardufoss",
+ "road": "E6",
+ "county": 55,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/1900176_2",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/69.145236,19.050546/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

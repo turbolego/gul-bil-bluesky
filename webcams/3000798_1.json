@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000798_1",
+ "lat": 60.249104,
+ "lon": 12.046095,
+ "place": "Roverud døgnhvileplass",
+ "orientation": "Roverud",
+ "road": "R2",
+ "county": 34,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000798_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/60.2491054,12.0460949/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

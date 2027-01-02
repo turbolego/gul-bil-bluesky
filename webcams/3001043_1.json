@@ -1,0 +1,16 @@
+{
+ "cameraId": "3001043_1",
+ "lat": 59.85886,
+ "lon": 6.873318,
+ "place": "Austmannalia",
+ "orientation": "Røldal",
+ "road": "E134",
+ "county": 46,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3001043_1",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/59.8588582,6.8733182/",
+ "lastUpdate": "2027-01-02T12:23:26+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": true,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}

@@ -1,0 +1,16 @@
+{
+ "cameraId": "3000060_2",
+ "lat": 60.415306,
+ "lon": 5.3201947,
+ "place": "Åsaneveien v/Glassknag",
+ "orientation": "sentrum",
+ "road": "E39",
+ "county": 46,
+ "imageUrl": "https://kamera.atlas.vegvesen.no/api/images/3000060_2",
+ "stillImageUrlDescription": "https://www.yr.no/nb/værvarsel/daglig-tabell/60.4153075,5.3201947/",
+ "lastUpdate": "2027-01-02T12:23:24+0100",
+ "status": "videoOrImagesAvailable",
+ "inBotCameraList": false,
+ "source": "https://ogckart-sn1.atlas.vegvesen.no/ogc/features/v1/collections/datex_3_1:CctvSimple/items",
+ "retrievedAt": "2027-01-02T11:24:26.987Z"
+}
