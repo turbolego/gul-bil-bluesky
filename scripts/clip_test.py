@@ -15,6 +15,7 @@ import sys
 import time
 from pathlib import Path
 
+import numpy as np
 import torch
 from PIL import Image
 from transformers import CLIPModel, CLIPProcessor
@@ -54,11 +55,26 @@ def embed_paths(paths, model, processor, batch_size=16):
     return torch.cat(vectors, dim=0)
 
 
+def cached_ref_vectors(markers):
+    path = Path("data/ref_clip_embeddings.json")
+    if not path.exists():
+        return None
+    try:
+        cache = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return None
+    if cache.get("model") != MODEL:
+        return None
+    vecs = cache.get("vectors") or {}
+    if not all(cam in vecs for cam in markers):
+        return None
+    return torch.tensor([vecs[cam] for cam in markers], dtype=torch.float32, device=DEVICE)
+
+
 def main():
     TEMP.mkdir(parents=True, exist_ok=True)
     markers = bm.load_markers()
     print(f"markers: {len(markers)}", flush=True)
-    ref_paths = bm.download_refs(markers, outdir=TEMP / "refs", force=False)
     known = bm.load_known()
     print(f"known URIs: {len(known)}", flush=True)
 
@@ -82,8 +98,14 @@ def main():
     model = CLIPModel.from_pretrained(MODEL).to(DEVICE).eval()
     processor = CLIPProcessor.from_pretrained(MODEL)
 
-    print("embedding refs...", flush=True)
-    ref_vectors = embed_paths([ref_paths[c] for c in markers], model, processor)
+    ref_vectors = cached_ref_vectors(list(markers))
+    if ref_vectors is None:
+        print("cache incomplete; downloading/embedding refs...", flush=True)
+        ref_paths = bm.download_refs(markers, outdir=TEMP / "refs", force=False)
+        print("embedding refs...", flush=True)
+        ref_vectors = embed_paths([ref_paths[c] for c in markers], model, processor)
+    else:
+        print("using cached ref embeddings", flush=True)
     ref_cams = list(markers.keys())
 
     print("embedding posts...", flush=True)
