@@ -1,12 +1,12 @@
 {
- "generatedAt": "2027-01-02T19:50:24.765687+00:00",
+ "generatedAt": "2027-01-02T20:35:28.576951+00:00",
  "posts": 725,
- "withCamera": 637,
- "review": 88,
+ "withCamera": 639,
+ "review": 86,
  "sourceCounts": {
   "log_uri": 100,
   "log_time": 0,
-  "ocr": 532
+  "ocr": 534
  },
  "discrepancies": [],
  "holdout": {
@@ -26,8 +26,8 @@
  },
  "ocrMatches": {
   "total": 725,
-  "confirmed": 637,
-  "review": 88
+  "confirmed": 639,
+  "review": 86
  },
  "reviewQueue": [
   {
@@ -55,19 +55,6 @@
    "clipTop": "1829023_1",
    "clipScore": 0.8368,
    "clipMargin": 0.0287
-  },
-  {
-   "rkey": "3lzo5j7ka5t2g",
-   "uri": "at://did:plc:xxxrvucygtttimdosojnojep/app.bsky.feed.post/3lzo5j7ka5t2g",
-   "at": "2025-09-25T14:20:17.864273Z",
-   "ocrLocation": "£10 Moskenes ferjexai (3 mon - retning Moskenes)",
-   "reason": "low score 88.4",
-   "bestCamera": "3000615_1",
-   "bestScore": 88.4,
-   "bestLocation": "E10 MOSKENES FERJEKAI (3moh - RETNING MOSKENES)",
-   "clipTop": "3001003_1",
-   "clipScore": 0.7955,
-   "clipMargin": 0.0024
   },
   {
    "rkey": "3m2al5rec662c",
@@ -120,19 +107,6 @@
    "clipTop": "3000626_1",
    "clipScore": 0.7204,
    "clipMargin": 0.0039
-  },
-  {
-   "rkey": "3m3yqrwciqh2n",
-   "uri": "at://did:plc:xxxrvucygtttimdosojnojep/app.bsky.feed.post/3m3yqrwciqh2n",
-   "at": "2025-10-25T06:22:11.890840Z",
-   "ocrLocation": "E6 Fauske dognhvileplass ¢3G@a0h - retning Fauske)",
-   "reason": "low score 86.9",
-   "bestCamera": "3000626_1",
-   "bestScore": 86.9,
-   "bestLocation": "E6 FAUSKE DAGNHVILEPLASS (36moh - RETNING FAUSKE)",
-   "clipTop": "3000626_1",
-   "clipScore": 0.8496,
-   "clipMargin": 0.0396
   },
   {
    "rkey": "3me6pie6dgq2n",

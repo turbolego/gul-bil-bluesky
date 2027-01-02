@@ -244,52 +244,20 @@
   "postUri": "at://did:plc:xxxrvucygtttimdosojnojep/app.bsky.feed.post/3lzo5j7ka5t2g",
   "rkey": "3lzo5j7ka5t2g",
   "postAt": "2025-09-25T14:20:17.864273Z",
-  "ocrText": "£10 Moskenes ferjexai (3 mon - retning Moskenes) 2025-09-25 16:59:47",
-  "ocrLocation": "£10 Moskenes ferjexai (3 mon - retning Moskenes)",
+  "ocrText": "E10 Moskenes ferjekai (3moh - retning Moskenes)",
+  "ocrLocation": "E10 Moskenes ferjekai (3moh - retning Moskenes)",
   "ocrTimestamp": "2025-09-25T16:59:47Z",
-  "ocrConfidence": 0.0,
+  "ocrConfidence": 100,
   "method": "ocr",
-  "camera": null,
-  "webcamCamera": null,
-  "webcamText": "",
-  "score": 88.4,
+  "camera": "3000615_1",
+  "webcamCamera": "3000615_1",
+  "webcamText": "E10 MOSKENES FERJEKAI (3moh - RETNING MOSKENES)",
+  "score": 100.0,
   "runnerUp": "3001115_1",
-  "runnerScore": 67.3,
-  "margin": 21.1,
-  "status": "review",
-  "note": "low score 88.4",
-  "candidates": [
-   {
-    "cameraId": "3000615_1",
-    "score": 88.4,
-    "location": "E10 MOSKENES FERJEKAI (3moh - RETNING MOSKENES)",
-    "tsRatio": 82.1
-   },
-   {
-    "cameraId": "3001115_1",
-    "score": 67.3,
-    "location": "FV17 VENNESUND FERJEKAI (3moh - RETNING VENNESUND)",
-    "tsRatio": 65.3
-   },
-   {
-    "cameraId": "3000034_1",
-    "score": 65.3,
-    "location": "E39 VESTNES FERGEKAI ( 5moh - RETNING VESTNES )",
-    "tsRatio": 57.5
-   },
-   {
-    "cameraId": "1429036_1",
-    "score": 64.5,
-    "location": "RV13 VANGSNES FERJEKAI (4moh - RETNING VINJE)",
-    "tsRatio": 62.4
-   },
-   {
-    "cameraId": "3000618_1",
-    "score": 63.3,
-    "location": "E6 SKARBERGET FERJEKAI (2moh - RETNING SKARBERGET)",
-    "tsRatio": 61.2
-   }
-  ]
+  "runnerScore": 76.3,
+  "margin": 23.7,
+  "status": "confirmed",
+  "note": ""
  },
  {
   "postUri": "at://did:plc:xxxrvucygtttimdosojnojep/app.bsky.feed.post/3m2n5gd5gah2d",
@@ -556,52 +524,20 @@
   "postUri": "at://did:plc:xxxrvucygtttimdosojnojep/app.bsky.feed.post/3m3yqrwciqh2n",
   "rkey": "3m3yqrwciqh2n",
   "postAt": "2025-10-25T06:22:11.890840Z",
-  "ocrText": "E6 Fauske dognhvileplass ¢3G@a0h - retning Fauske) 2025-10-25 08:24:22",
-  "ocrLocation": "E6 Fauske dognhvileplass ¢3G@a0h - retning Fauske)",
+  "ocrText": "E6 Fauske døgnhvileplass (36moh - retning Fauske)",
+  "ocrLocation": "E6 Fauske døgnhvileplass (36moh - retning Fauske)",
   "ocrTimestamp": "2025-10-25T08:24:22Z",
-  "ocrConfidence": 0.0,
+  "ocrConfidence": 100,
   "method": "ocr",
-  "camera": null,
-  "webcamCamera": null,
-  "webcamText": "",
-  "score": 86.9,
+  "camera": "3000626_1",
+  "webcamCamera": "3000626_1",
+  "webcamText": "E6 FAUSKE DAGNHVILEPLASS (36moh - RETNING FAUSKE)",
+  "score": 98.0,
   "runnerUp": "1800597_1",
-  "runnerScore": 65.1,
-  "margin": 21.8,
-  "status": "review",
-  "note": "low score 86.9",
-  "candidates": [
-   {
-    "cameraId": "3000626_1",
-    "score": 86.9,
-    "location": "E6 FAUSKE DAGNHVILEPLASS (36moh - RETNING FAUSKE)",
-    "tsRatio": 82.8
-   },
-   {
-    "cameraId": "1800597_1",
-    "score": 65.1,
-    "location": "E6 TUSSVIKA (93moh - RETNING FAUSKE)",
-    "tsRatio": 71.4
-   },
-   {
-    "cameraId": "3000881_1",
-    "score": 64.1,
-    "location": "E39 VIKESA DAGNHVILEPLASS (79moh - RETNING BJERKREIM)",
-    "tsRatio": 58.3
-   },
-   {
-    "cameraId": "3001144_1",
-    "score": 61.0,
-    "location": "E6 VINSTRA DEGNHVILEPLASS NEDRE, KAMERA 1 - RETNING OST",
-    "tsRatio": 62.9
-   },
-   {
-    "cameraId": "3001129_1",
-    "score": 60.4,
-    "location": "£134 SELJORD DOGNHVILEPLASS (145moh - RETNING NOTODDEN )",
-    "tsRatio": 64.9
-   }
-  ]
+  "runnerScore": 75.3,
+  "margin": 22.7,
+  "status": "confirmed",
+  "note": ""
  },
  {
   "postUri": "at://did:plc:xxxrvucygtttimdosojnojep/app.bsky.feed.post/3m4fda4f7cx2a",
