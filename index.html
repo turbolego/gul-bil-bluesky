@@ -145,8 +145,8 @@
   .toolbar button:hover, .toolbar select:hover { border-color: rgba(250,204,21,.4); }
   .toolbar button.active { border-color: var(--yellow); color: var(--yellow); }
 
-  #map { min-height: 0; height: 100%; background: #070d16; }
-  .leaflet-container { font: inherit; background: #070d16; }
+  #map { min-height: 0; height: 100%; background: #e6ebf0; }
+  .leaflet-container { font: inherit; background: #e6ebf0; }
   .leaflet-control-zoom a { background: #0b1220 !important; color: var(--text) !important; border-color: var(--line) !important; }
   .leaflet-bar { border: 1px solid var(--line) !important; border-radius: 10px !important; overflow: hidden; }
   .leaflet-bar a { background: transparent !important; }
@@ -254,9 +254,9 @@ const leafletMap = L.map("map", {
   center: [62.0, 10.0],
   zoom: 5,
   minZoom: 4,
-  maxZoom: 13,
+  maxZoom: 18,
   worldCopyJump: false,
-  maxBounds: [[54.0, 2.0], [72.5, 32.0]],
+  maxBounds: [[57.4, 3.4], [71.8, 32.2]],
   maxBoundsViscosity: 0.8
 });
 
@@ -267,14 +267,38 @@ const carto = L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y
   attribution: "&copy; OpenStreetMap contributors &copy; CARTO",
   subdomains: "abcd",
   maxZoom: 19
-}).addTo(leafletMap);
+});
 
 const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
   attribution: "&copy; OpenStreetMap contributors",
   maxZoom: 19
 });
 
-L.control.layers(null, {"Dark (CARTO)": carto, "OSM": osm}, { collapsed: false }).addTo(leafletMap);
+// Kartverket's no-key WMTS base map. Note the WMTS tile order: z / y / x.
+function kartverketLayer(layer, attribution) {
+  const Fixed = L.TileLayer.extend({
+    getTileUrl(coords) {
+      return `https://cache.kartverket.no/v1/wmts/1.0.0/${layer}/default/webmercator/${coords.z}/${coords.y}/${coords.x}.png`;
+    }
+  });
+  return new Fixed("", {
+    attribution,
+    minZoom: 4,
+    maxZoom: 18,
+    keepBuffer: 2
+  });
+}
+
+const topo = kartverketLayer("topo", "&copy; <a href=\"https://www.kartverket.no\">Kartverket</a> (CC BY 4.0)");
+const topoGrey = kartverketLayer("topograatone", "&copy; <a href=\"https://www.kartverket.no\">Kartverket</a> (CC BY 4.0)");
+topo.addTo(leafletMap);
+
+L.control.layers({
+  "Kartverket topo": topo,
+  "Kartverket grey": topoGrey,
+  "OSM": osm,
+  "Dark (CARTO)": carto
+}, null, { collapsed: false }).addTo(leafletMap);
 
 const allLayer = L.layerGroup();
 

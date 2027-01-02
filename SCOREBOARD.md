@@ -65,8 +65,12 @@ python3 scripts/build_scoreboard_data.py
 
 `data/posts.json` is the curated post list. Refreshing it requires re-pulling the Bluesky window and the current Action logs; the API/log limits above mean a full historical refresh is not possible from the public data today. A bot change that logs the camera ID per post would make future refreshes complete.
 
+## Basemap
+
+The default base layer is Kartverket's topographic Norwegian map (`topo`) from its no-key WMTS: `https://cache.kartverket.no/v1/wmts/1.0.0/topo/default/webmercator/{z}/{y}/{x}.png` (Web Mercator, z4–18, PNG). It requires no API key. Kartverket's grey `topograatone`, OSM, and CARTO dark are available from the layer control. Kartverket data is © Kartverket, CC BY 4.0.
+
 ## Notes
 
-- The map uses Leaflet with CARTO/OSM tiles; camera data is attributed to Statens vegvesen.
+- The map uses Leaflet; camera data is attributed to Statens vegvesen.
 - "All cameras" shows all 929 webcams; the colored circles are cameras with at least one post.
 - The site is served from the repository root (`index.html` on `main`) via GitHub Pages.
