@@ -97,12 +97,9 @@ def main():
         return 0
 
     TEMP.mkdir(parents=True, exist_ok=True)
-    paths = []
-    for cam in todo:
-        p = TEMP / f"{cam}.jpg"
-        if not (p.exists() and p.stat().st_size > 1000):
-            bm.download_image(bm.IMAGES + cam, p)
-        paths.append(p)
+    subset = {cam: markers[cam] for cam in todo}
+    ref_paths = bm.download_refs(subset, outdir=TEMP, force=False)
+    paths = [ref_paths[cam] for cam in todo]
 
     log("loading CLIP...")
     model = CLIPModel.from_pretrained(MODEL).to(DEVICE).eval()
