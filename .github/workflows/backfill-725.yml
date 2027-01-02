@@ -11,6 +11,10 @@ on:
         description: "End feed post index (exclusive)"
         type: string
         default: "725"
+      dry_run:
+        description: "Match and report without committing data"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -37,6 +41,7 @@ jobs:
           python scripts/backfill_clip.py \
             --chunk "${{ inputs.start }}" "${{ inputs.end }}"
       - name: Commit and push data
+        if: inputs.dry_run != true
         run: |
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"
