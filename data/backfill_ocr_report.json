@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T19:43:12.012835+00:00",
+ "generatedAt": "2027-01-02T19:50:24.765687+00:00",
  "posts": 725,
  "withCamera": 637,
  "review": 88,
@@ -14,6 +14,15 @@
   "top1": 91,
   "top3": 91,
   "note": "7 log/image conflicts + 2 unreadable OCR; 91/100 top1, 91/100 top3"
+ },
+ "deletedCheck": {
+  "authorFeed": "gulbilbot.bsky.social",
+  "currentFeedPosts": 726,
+  "listUrisInFeed": 725,
+  "reviewUrisInFeed": 88,
+  "missingFromFeed": 0,
+  "extraNotInList": "3n6565p7wqf2l (2027-01-02T16:48:40Z, after the 2026-12-30 list cutoff)",
+  "conclusion": "All 725 list URIs, including all 88 review URIs, are live in the current author feed; the 725 are not deleted posts."
  },
  "ocrMatches": {
   "total": 725,
