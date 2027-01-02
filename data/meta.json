@@ -3,6 +3,7 @@
  "generatedAt": "2026-12-30T20:40:09Z",
  "posts": 105,
  "uniqueCameras": 53,
+ "mapMarkers": 929,
  "dateRange": {
   "start": "2026-10-04T15:08:40Z",
   "end": "2026-12-30T20:40:09Z"
@@ -93,8 +94,8 @@
  ],
  "sources": {
   "posts": "Bluesky search API (newest 100 posts from @gulbilbot.bsky.social) + GitHub Actions run logs",
-  "cameraLocations": "Statens vegvesen OGC API Features datex_3_1:CctvSimple (POINT geometry)",
+  "mapMarkers": "Statens vegvesen OGC API Features datex_3_1:CctvSimple; committed in data/map_markers.geojson and refreshed by .github/workflows/update-map-markers.yml",
   "cameraIndex": "valid_webcam_ids.txt line N == run log index N"
  },
- "coverageNote": "The public Bluesky search endpoint returns only the newest 100 posts (pagination is not available in this environment), and GitHub Action logs/artifacts expire. This dataset covers the posts visible from 2026-10-04 to 2026-12-30; the account reports 725 posts total."
+ "coverageNote": "The public Bluesky search endpoint returns only the newest 100 posts (pagination is not available in this environment), and GitHub Action logs/artifacts expire. This dataset covers the posts visible from 2026-10-04 to 2026-12-30; the account reports 725 posts total. The 929 map markers are separate Vegvesen metadata and do not depend on Bluesky."
 }

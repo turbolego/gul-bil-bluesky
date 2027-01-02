@@ -205,6 +205,9 @@
           <span id="noticeRange">4 Oct – 30 Dec 2026</span>.
           The account reports 725 posts in total. The public Bluesky search API returns only the newest 100 posts,
           and GitHub Action logs/artifacts expire, so older posts are outside this dataset.
+          <div class="dim" style="margin-top:7px">Map markers: all 929 Vegvesen cameras are committed in
+          <code>data/map_markers.geojson</code> and refreshed by the <code>update-map-markers</code> workflow.
+          The page makes no Bluesky API calls.</div>
         </div>
 
         <div class="stats">
@@ -233,6 +236,7 @@
           <ul>
             <li>Each Bluesky post was matched to its GitHub Actions run and log line; the log's camera index maps to <code>valid_webcam_ids.txt</code> line N.</li>
             <li>Webcam coordinates come from Statens vegvesen's OGC API Features collection <code>datex_3_1:CctvSimple</code> (POINT geometry).</li>
+            <li>All 929 map markers are committed in <code>data/map_markers.geojson</code> and refreshed by the <code>update-map-markers</code> GitHub Actions workflow; the page makes no Bluesky API calls.</li>
             <li>One metadata file per webcam ID is stored in <code>webcams/</code>.</li>
             <li>Posts before the log/artifact retention window are not included.</li>
           </ul>
@@ -248,7 +252,7 @@
 <script>
 const META_URL = "data/meta.json";
 const CARS_URL = "data/yellow_cars.geojson";
-const ALL_URL  = "data/webcams.geojson";
+const ALL_URL  = "data/map_markers.geojson";
 
 const leafletMap = L.map("map", {
   center: [62.0, 10.0],

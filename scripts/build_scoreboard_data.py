@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
 """
-Build the scoreboard data files from data/posts.json + data/webcams.geojson.
+Build the scoreboard data files from data/posts.json + data/map_markers.geojson.
 
 data/posts.json is the curated list of posts:
     {"uri": "<at uri or null>", "camera": "<webcam id>", "at": "<ISO UTC>",
      "run": "<github run id>", "index": <log index>, "source": "bluesky|github-log"}
+
+data/map_markers.geojson is the static, committed map layer (all 929 Vegvesen
+cameras).  It is refreshed by .github/workflows/update-map-markers.yml from the
+Vegvesen OGC API and does not require the Bluesky API at runtime.
 
 Outputs:
     data/yellow_cars.geojson  cameras with >=1 post, with counts and dates
@@ -26,8 +30,14 @@ def load(name):
 
 def main():
     posts = load("posts.json")
-    webcams = load("webcams.geojson")["features"]
-    meta_by_id = {f["properties"]["cameraId"]: f["properties"] for f in webcams}
+    markers = load("map_markers.geojson")["features"]
+    meta_by_id = {f["properties"]["cameraId"]: f["properties"] for f in markers}
+
+    missing = sorted({p["camera"] for p in posts} - set(meta_by_id))
+    if missing:
+        print(f"Posts reference cameras missing from map_markers.geojson: {missing}",
+              file=sys.stderr)
+        return 1
 
     posts = sorted(posts, key=lambda p: p["at"])
     counts = Counter(p["camera"] for p in posts)
@@ -38,7 +48,7 @@ def main():
 
     features = []
     for cam, n in counts.most_common():
-        m = meta_by_id.get(cam, {})
+        m = meta_by_id[cam]
         features.append({
             "type": "Feature",
             "id": cam,
@@ -69,6 +79,7 @@ def main():
         "generatedAt": posts[-1]["at"] if posts else None,
         "posts": len(posts),
         "uniqueCameras": len(counts),
+        "mapMarkers": len(markers),
         "dateRange": {"start": posts[0]["at"] if posts else None,
                       "end": posts[-1]["at"] if posts else None},
         "postsWithBlueskyUri": with_posts_uri,
@@ -76,18 +87,19 @@ def main():
         "topCameras": [{"cameraId": c, "count": n} for c, n in counts.most_common(20)],
         "sources": {
             "posts": "Bluesky search API (newest 100 posts from @gulbilbot.bsky.social) + GitHub Actions run logs",
-            "cameraLocations": "Statens vegvesen OGC API Features datex_3_1:CctvSimple (POINT geometry)",
+            "mapMarkers": "Statens vegvesen OGC API Features datex_3_1:CctvSimple; committed in data/map_markers.geojson and refreshed by .github/workflows/update-map-markers.yml",
             "cameraIndex": "valid_webcam_ids.txt line N == run log index N",
         },
         "coverageNote": ("The public Bluesky search endpoint returns only the newest 100 posts "
                          "(pagination is not available in this environment), and GitHub Action "
                          "logs/artifacts expire. This dataset covers the posts visible from "
-                         "2026-10-04 to 2026-12-30; the account reports 725 posts total."),
+                         "2026-10-04 to 2026-12-30; the account reports 725 posts total. "
+                         "The 929 map markers are separate Vegvesen metadata and do not depend on Bluesky."),
     }
     with open(os.path.join(DATA, "meta.json"), "w", encoding="utf-8") as fh:
         json.dump(doc, fh, ensure_ascii=False, indent=1)
 
-    print(f"posts={len(posts)} cameras={len(counts)} with_uri={with_posts_uri}")
+    print(f"posts={len(posts)} cameras={len(counts)} markers={len(markers)} with_uri={with_posts_uri}")
     return 0
 
 
