@@ -1,0 +1,94 @@
+{
+ "mode": "new",
+ "generatedAt": "2027-01-02T16:52:54Z",
+ "posts": 106,
+ "uniqueCameras": 54,
+ "logKnown": 5,
+ "matchedByClip": 1,
+ "withoutCamera": 0,
+ "lowConfidenceMargin": 0,
+ "lowConfidenceUris": [],
+ "topCameras": [
+  {
+   "cameraId": "1229009_2",
+   "count": 9
+  },
+  {
+   "cameraId": "3000662_1",
+   "count": 9
+  },
+  {
+   "cameraId": "0629020_1",
+   "count": 7
+  },
+  {
+   "cameraId": "3000881_1",
+   "count": 7
+  },
+  {
+   "cameraId": "3000805_1",
+   "count": 6
+  },
+  {
+   "cameraId": "3000930_1",
+   "count": 6
+  },
+  {
+   "cameraId": "3000626_1",
+   "count": 4
+  },
+  {
+   "cameraId": "3000759_1",
+   "count": 4
+  },
+  {
+   "cameraId": "3000615_1",
+   "count": 3
+  },
+  {
+   "cameraId": "1429039_1",
+   "count": 2
+  },
+  {
+   "cameraId": "3000075_1",
+   "count": 2
+  },
+  {
+   "cameraId": "3000616_1",
+   "count": 2
+  },
+  {
+   "cameraId": "3000618_1",
+   "count": 2
+  },
+  {
+   "cameraId": "3000621_1",
+   "count": 2
+  },
+  {
+   "cameraId": "3000622_1",
+   "count": 2
+  },
+  {
+   "cameraId": "0629026_1",
+   "count": 1
+  },
+  {
+   "cameraId": "0929004_1",
+   "count": 1
+  },
+  {
+   "cameraId": "1129016_1",
+   "count": 1
+  },
+  {
+   "cameraId": "1129017_1",
+   "count": 1
+  },
+  {
+   "cameraId": "1129022_2",
+   "count": 1
+  }
+ ],
+ "postsWithoutCamera": []
+}
