@@ -86,15 +86,14 @@ def main():
         "postsFromWorkflowLogOnly": len(posts) - with_posts_uri,
         "topCameras": [{"cameraId": c, "count": n} for c, n in counts.most_common(20)],
         "sources": {
-            "posts": "Bluesky search API (newest 100 posts from @gulbilbot.bsky.social) + GitHub Actions run logs",
+            "posts": "Bluesky getAuthorFeed full history (725 posts) + CLIP image matching; 105 log-known from GitHub Actions logs",
             "mapMarkers": "Statens vegvesen OGC API Features datex_3_1:CctvSimple; committed in data/map_markers.geojson and refreshed by .github/workflows/update-map-markers.yml",
-            "cameraIndex": "valid_webcam_ids.txt line N == run log index N",
+            "cameraIndex": "valid_webcam_ids.txt line N == run log index N; CLIP ref embeddings cached in data/ref_clip_embeddings.json",
         },
-        "coverageNote": ("The public Bluesky search endpoint returns only the newest 100 posts "
-                         "(pagination is not available in this environment), and GitHub Action "
-                         "logs/artifacts expire. This dataset covers the posts visible from "
-                         "2026-10-04 to 2026-12-30; the account reports 725 posts total. "
-                         "The 929 map markers are separate Vegvesen metadata and do not depend on Bluesky."),
+        "coverageNote": ("Complete 725-post history from 2025-07-30 to 2026-12-30. "
+                         "Camera IDs come from the 105 archived Actions-log posts and CLIP image "
+                         "matching for the rest; the 929 map markers are separate Statens vegvesen "
+                         "OGC metadata refreshed by update-map-markers.yml, not Bluesky."),
     }
     with open(os.path.join(DATA, "meta.json"), "w", encoding="utf-8") as fh:
         json.dump(doc, fh, ensure_ascii=False, indent=1)

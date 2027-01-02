@@ -1,0 +1,56 @@
+name: backfill-725
+
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "First feed post index (0-based, oldest first)"
+        type: string
+        default: "0"
+      end:
+        description: "End feed post index (exclusive)"
+        type: string
+        default: "725"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: backfill-725
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          pip install --quiet torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet transformers pillow numpy opencv-python-headless
+      - name: Backfill chunk
+        run: |
+          python scripts/backfill_clip.py \
+            --chunk "${{ inputs.start }}" "${{ inputs.end }}"
+      - name: Commit and push data
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/posts.json data/yellow_cars.geojson data/meta.json data/backfill_report.json
+            git commit -m "Backfill Gul Bil posts with CLIP camera matches"
+            git push
+          else
+            echo "No data changes"
+          fi
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: backfill-report
+          path: data/backfill_report.json
+          if-no-files-found: warn
