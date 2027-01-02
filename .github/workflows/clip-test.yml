@@ -1,0 +1,30 @@
+name: clip-test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          pip install --quiet torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet transformers pillow numpy opencv-python-headless
+      - name: Evaluate CLIP on log-known posts
+        run: python scripts/clip_test.py
+      - name: Upload CLIP report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: clip-test-report
+          path: data/clip_report.json
+          if-no-files-found: warn
