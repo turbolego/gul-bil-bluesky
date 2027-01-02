@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual backfill review — Gul Bil</title>
+<style>
+  :root { color-scheme: dark; --bg:#0b1118; --panel:#111a23; --line:#22303d; --text:#e8eef4; --muted:#91a3b3; --accent:#f0b429; --ok:#57d9a3; --bad:#ff7b72; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.45 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+  header { position:sticky; top:0; z-index:10; background:#0b1118ee; backdrop-filter:blur(8px); border-bottom:1px solid var(--line); padding:12px 16px; }
+  h1 { font-size:18px; margin:0 0 4px; }
+  .meta { color:var(--muted); font-size:13px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:8px; }
+  button, select, input[type=text] { background:#18242e; color:var(--text); border:1px solid var(--line); border-radius:7px; padding:7px 9px; font:inherit; }
+  button { cursor:pointer; }
+  button.primary { background:var(--accent); color:#101010; border-color:var(--accent); font-weight:600; }
+  button:disabled { opacity:.45; cursor:not-allowed; }
+  .stats { color:var(--muted); font-size:13px; }
+  .stats b { color:var(--text); }
+  main { padding:16px; max-width:1100px; margin:0 auto; }
+  .filters { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(320px,1fr)); gap:12px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:11px; overflow:hidden; display:flex; flex-direction:column; }
+  .card .body { padding:10px 12px; display:flex; flex-direction:column; gap:8px; }
+  .card img { width:100%; aspect-ratio:4/3; object-fit:cover; background:#0a0f14; display:block; }
+  .time { color:var(--muted); font-size:12px; }
+  .text { font-size:13px; white-space:pre-wrap; }
+  .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .cam { flex:1 1 220px; min-width:200px; }
+  .known { color:var(--ok); font-size:13px; }
+  .pending { color:var(--bad); font-size:13px; }
+  .done { color:var(--ok); font-size:13px; }
+  .hidden { display:none !important; }
+  .toolbar { position:sticky; bottom:0; background:#0b1118ee; border-top:1px solid var(--line); padding:10px 16px; display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  .hint { color:var(--muted); font-size:12px; }
+  .empty { color:var(--muted); padding:24px; text-align:center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Manual backfill review — Gul Bil</h1>
+  <div class="meta">725 bot posts · 105 log-confirmed · 620 need a camera click · 929 Vegvesen cameras</div>
+  <div class="bar">
+    <button id="download" class="primary" disabled>Download reviewed JSON</button>
+    <button id="reset">Reset local selections</button>
+    <span class="stats" id="stats">Loading…</span>
+    <span class="hint">Selections are saved in this browser; the download includes the 105 confirmed plus your picks.</span>
+  </div>
+</header>
+<main>
+  <div class="filters">
+    <select id="filter">
+      <option value="review">Needs review (620)</option>
+      <option value="confirmed">Confirmed (105)</option>
+      <option value="all">All (725)</option>
+    </select>
+    <input id="search" type="text" placeholder="Search text, URI or camera…">
+  </div>
+  <div id="list" class="grid"></div>
+  <datalist id="cams"></datalist>
+  <div id="empty" class="empty hidden">No posts match this filter.</div>
+</main>
+<div class="toolbar">
+  <span class="hint" id="status"></span>
+  <button id="download2" class="primary" disabled>Download JSON</button>
+</div>
+<script>
+const DATA_URL = 'data/posts_725.json';
+const MARKERS_URL = 'data/map_markers.geojson';
+const LS_KEY = 'gulbil_manual_matches_v1';
+let posts = [], markers = [], cameraOptions = [], selected = {}, filter = 'review', query = '';
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtTime = s => { try { return new Date(s).toLocaleString(); } catch { return s || ''; } };
+
+function cameraLabel(id) {
+  const m = markers.find(x => x.cameraId === id);
+  if (!m) return id || '—';
+  const bits = [m.place, m.road, m.county ? 'fylke ' + m.county : ''].filter(Boolean);
+  return id + ' — ' + bits.join(' · ');
+}
+
+async function init() {
+  const [p, m] = await Promise.all([
+    fetch(DATA_URL).then(r => r.json()),
+    fetch(MARKERS_URL).then(r => r.json())
+  ]);
+  posts = p;
+  markers = m.features.map(f => ({ cameraId: f.properties.cameraId, place: f.properties.place, road: f.properties.road, county: f.properties.county, lat: f.properties.lat, lon: f.properties.lon }));
+  cameraOptions = markers.map(x => x.cameraId + ' — ' + [x.place, x.road].filter(Boolean).join(' ')).filter(Boolean);
+  $('cams').innerHTML = cameraOptions.map(c => '<option value="' + esc(c) + '">').join('');
+  try { selected = JSON.parse(localStorage.getItem(LS_KEY) || '{}'); } catch { selected = {}; }
+  render();
+  updateStats();
+  $('download').disabled = $('download2').disabled = !(Object.keys(selected).length > 0);
+}
+
+function updateStats() {
+  const review = posts.filter(p => p.needs_review && !selected[p.uri]);
+  const confirmed = posts.filter(p => p.confirmed);
+  const selectedCount = Object.keys(selected).length;
+  $('stats').innerHTML = `<b>${posts.length}</b> posts · <b>${confirmed.length}</b> log-confirmed · <b>${review.length}</b> still needing review · <b>${selectedCount}</b> selected here`;
+  $('status').textContent = `Reviewed in this browser: ${selectedCount}. Download and send the JSON to the assistant.`;
+}
+
+function render() {
+  const list = $('list');
+  list.innerHTML = '';
+  const q = query.toLowerCase();
+  const visible = posts.filter(p => {
+    if (filter === 'review' && !(p.needs_review && !selected[p.uri])) return false;
+    if (filter === 'confirmed' && !p.confirmed) return false;
+    if (filter === 'all' && false) return false;
+    if (q) {
+      const hay = `${p.text} ${p.uri} ${p.camera || ''}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  $('empty').classList.toggle('hidden', visible.length > 0);
+  for (const p of visible) {
+    const isKnown = p.confirmed && !selected[p.uri];
+    const chosen = selected[p.uri] || p.camera || '';
+    const card = document.createElement('article');
+    card.className = 'card';
+    card.innerHTML = `
+      <img loading="lazy" src="${esc(p.thumb || p.fullsize)}" alt="">
+      <div class="body">
+        <div class="time">${esc(fmtTime(p.at))} · <span title="${esc(p.uri)}">${esc(p.uri.split('/').pop())}</span></div>
+        <div class="text">${esc(p.text || 'GUL BIL!')}</div>
+        <div class="row">
+          <input id="cam-${esc(p.uri)}" class="cam" list="cams" value="${esc(chosen)}" placeholder="Camera ID / place…" ${isKnown ? 'disabled' : ''}>
+          <span class="${isKnown ? 'known' : (chosen ? 'done' : 'pending')}">${isKnown ? 'log-confirmed' : (chosen ? 'selected' : 'needs review')}</span>
+        </div>
+      </div>`;
+    list.appendChild(card);
+    if (!isKnown) {
+      const input = $('cam-' + CSS.escape(p.uri));
+      input.addEventListener('input', () => {
+        const v = input.value.trim();
+        if (v) { selected[p.uri] = v; } else { delete selected[p.uri]; }
+        localStorage.setItem(LS_KEY, JSON.stringify(selected));
+        const label = card.querySelector('.row span:last-child');
+        if (label) label.className = chosen ? 'done' : 'pending';
+        label.textContent = chosen ? 'selected' : 'needs review';
+        updateStats();
+        $('download').disabled = $('download2').disabled = !(Object.keys(selected).length > 0);
+      });
+    }
+  }
+}
+
+$('filter').addEventListener('change', e => { filter = e.target.value; render(); });
+$('search').addEventListener('input', e => { query = e.target.value.trim(); render(); });
+$('reset').addEventListener('click', () => { if (confirm('Clear local selections?')) { localStorage.removeItem(LS_KEY); selected = {}; render(); updateStats(); } });
+function download() {
+  const payload = {
+    generated_at: new Date().toISOString(),
+    source: 'manual review',
+    posts: posts.map(p => ({ uri: p.uri, camera: selected[p.uri] || p.camera || null, confirmed: !!(p.confirmed || selected[p.uri]) }))
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'manual_matches.json';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+$('download').addEventListener('click', download);
+$('download2').addEventListener('click', download);
+init();
+</script>
+</body>
+</html>
